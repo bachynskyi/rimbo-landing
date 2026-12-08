@@ -500,7 +500,7 @@ export const dictionaries = {
     // Privacy Policy
     privacy: {
       title: "Політика конфіденційності",
-      lastUpdated: "Дата публікації: 15 лютого 2026 р.",
+      lastUpdated: "Дата публікації: 8 грудня 2026 р.",
       backLabel: "На головну",
       sections: [
         {
@@ -526,6 +526,10 @@ export const dictionaries = {
         {
           heading: "Треті сторони, що залучаються до обробки",
           content: "Supabase (Австрія, EU-central-1) — хостинг бази даних та автентифікація.\n\nGoogle Maps API — сервіс визначення місцезнаходження локацій.\n\nApple Wallet / Google Wallet — генерація цифрових перепусток.\n\nMicrosoft Clarity (Microsoft Corporation, США) — опціональний інструмент продуктової аналітики, що записує псевдонімізовані повтори сесій, теплові карти кліків та карти прокручування і допомагає нам виявляти проблеми з юзабіліті. Завантажується лише після згоди з cookie-банером, не створює рекламних профілів і не отримує вашу електронну пошту, телефон чи ім'я. Обробка регулюється стандартним Data Processing Addendum Microsoft для Clarity.\n\nМи не продаємо та не передаємо персональні дані третім сторонам для маркетингових цілей.",
+        },
+        {
+          heading: "Вхід через Google і номер телефону",
+          content: "Коли ви входите в Rimbo через Google і погоджуєтесь на екрані згоди Google, Rimbo зчитує підтверджений номер телефону вашого облікового запису Google (Google People API, дозвіл user.phonenumbers.read).\n\nЦей номер використовується лише для заповнення номера телефону вашого облікового запису Rimbo, щоб його не потрібно було ще раз підтверджувати SMS-кодом. Ми не продаємо його, не передаємо третім сторонам для їхніх власних цілей і не використовуємо для реклами. Ви можете змінити або видалити номер у своєму профілі, а також скасувати доступ Rimbo в налаштуваннях облікового запису Google: [myaccount.google.com/permissions](https://myaccount.google.com/permissions).\n\nВикористання та передача Rimbo інформації, отриманої від Google API, будь-якому іншому застосунку відповідатиме [Політиці щодо даних користувачів у службах Google API](https://developers.google.com/terms/api-services-user-data-policy), включно з вимогами обмеженого використання (Limited Use).",
         },
         {
           heading: "Зберігання даних",
@@ -2392,7 +2396,7 @@ export const dictionaries = {
     // Privacy Policy
     privacy: {
       title: "Privacy Policy",
-      lastUpdated: "Publication date: February 15, 2026",
+      lastUpdated: "Publication date: December 8, 2026",
       backLabel: "Back to home",
       sections: [
         {
@@ -2418,6 +2422,10 @@ export const dictionaries = {
         {
           heading: "Third-Party Processors",
           content: "Supabase (Austria, EU-central-1) — database hosting and authentication.\n\nGoogle Maps API — location services.\n\nApple Wallet / Google Wallet — digital pass generation.\n\nMicrosoft Clarity (Microsoft Corporation, United States) — optional product-analytics tool that records pseudonymised session replays, click heatmaps, and scroll maps to help us identify usability issues. Loaded only after consent via the cookie banner; does not build advertising profiles and does not receive your email, phone, or name. Processing is governed by Microsoft's standard Data Processing Addendum for Clarity.\n\nWe do not sell or share personal data with third parties for marketing purposes.",
+        },
+        {
+          heading: "Google Sign-In and Phone Number",
+          content: "When you sign in to Rimbo with Google and agree on Google's consent screen, Rimbo reads the verified phone number of your Google account (Google People API, scope user.phonenumbers.read).\n\nThis number is used only to fill in the phone number of your Rimbo account, so that it does not have to be confirmed again with an SMS code. It is not sold, not shared with third parties for their own purposes, and not used for advertising. You can change or remove the number in your profile, and you can revoke Rimbo's access in your Google account settings: [myaccount.google.com/permissions](https://myaccount.google.com/permissions).\n\nRimbo's use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.",
         },
         {
           heading: "Data Retention",
