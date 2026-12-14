@@ -500,7 +500,7 @@ export const dictionaries = {
     // Privacy Policy
     privacy: {
       title: "Політика конфіденційності",
-      lastUpdated: "Дата публікації: 15 лютого 2026 р.",
+      lastUpdated: "Дата оновлення: 14 грудня 2026 р.",
       backLabel: "На головну",
       sections: [
         {
@@ -525,7 +525,7 @@ export const dictionaries = {
         },
         {
           heading: "Треті сторони, що залучаються до обробки",
-          content: "Supabase (Австрія, EU-central-1) — хостинг бази даних та автентифікація.\n\nGoogle Maps API — сервіс визначення місцезнаходження локацій.\n\nApple Wallet / Google Wallet — генерація цифрових перепусток.\n\nMicrosoft Clarity (Microsoft Corporation, США) — опціональний інструмент продуктової аналітики, що записує псевдонімізовані повтори сесій, теплові карти кліків та карти прокручування і допомагає нам виявляти проблеми з юзабіліті. Завантажується лише після згоди з cookie-банером, не створює рекламних профілів і не отримує вашу електронну пошту, телефон чи ім'я. Обробка регулюється стандартним Data Processing Addendum Microsoft для Clarity.\n\nМи не продаємо та не передаємо персональні дані третім сторонам для маркетингових цілей.",
+          content: "Supabase (Австрія, EU-central-1) — хостинг бази даних та автентифікація.\n\nGoogle Maps API — сервіс визначення місцезнаходження локацій.\n\nApple Wallet / Google Wallet — генерація цифрових перепусток.\n\nMicrosoft Clarity (Microsoft Corporation, США) — опціональний інструмент продуктової аналітики, що записує псевдонімізовані повтори сесій, теплові карти кліків та карти прокручування і допомагає нам виявляти проблеми з юзабіліті. Завантажується лише після згоди з cookie-банером, не створює рекламних профілів і не отримує вашу електронну пошту, телефон чи ім'я. Обробка регулюється стандартним Data Processing Addendum Microsoft для Clarity.\n\nMeta Pixel (Meta Platforms Ireland Ltd.) вимірює ефективність нашої реклами у Facebook та Instagram: фіксує перегляди сторінок сайту та факт надсилання заявки. Meta отримує технічні дані браузера (IP-адресу, ідентифікатори cookie, адресу сторінки), але не отримує ім'я, телефон чи електронну пошту із заявки. Обробка регулюється Умовами бізнес-інструментів Meta.\n\nМи не продаємо персональні дані. Окрім Meta Pixel, описаного вище, ми не передаємо персональні дані третім сторонам для маркетингових цілей.",
         },
         {
           heading: "Зберігання даних",
@@ -2392,7 +2392,7 @@ export const dictionaries = {
     // Privacy Policy
     privacy: {
       title: "Privacy Policy",
-      lastUpdated: "Publication date: February 15, 2026",
+      lastUpdated: "Last updated: December 14, 2026",
       backLabel: "Back to home",
       sections: [
         {
@@ -2417,7 +2417,7 @@ export const dictionaries = {
         },
         {
           heading: "Third-Party Processors",
-          content: "Supabase (Austria, EU-central-1) — database hosting and authentication.\n\nGoogle Maps API — location services.\n\nApple Wallet / Google Wallet — digital pass generation.\n\nMicrosoft Clarity (Microsoft Corporation, United States) — optional product-analytics tool that records pseudonymised session replays, click heatmaps, and scroll maps to help us identify usability issues. Loaded only after consent via the cookie banner; does not build advertising profiles and does not receive your email, phone, or name. Processing is governed by Microsoft's standard Data Processing Addendum for Clarity.\n\nWe do not sell or share personal data with third parties for marketing purposes.",
+          content: "Supabase (Austria, EU-central-1) — database hosting and authentication.\n\nGoogle Maps API — location services.\n\nApple Wallet / Google Wallet — digital pass generation.\n\nMicrosoft Clarity (Microsoft Corporation, United States) — optional product-analytics tool that records pseudonymised session replays, click heatmaps, and scroll maps to help us identify usability issues. Loaded only after consent via the cookie banner; does not build advertising profiles and does not receive your email, phone, or name. Processing is governed by Microsoft's standard Data Processing Addendum for Clarity.\n\nMeta Pixel (Meta Platforms Ireland Ltd.) measures how our Facebook and Instagram ads perform: it records site page views and that a contact request was sent. Meta receives technical browser data (IP address, cookie identifiers, page address) but not the name, phone or email from the request. Processing is governed by the Meta Business Tools Terms.\n\nWe do not sell personal data. Apart from the Meta Pixel described above, we do not share personal data with third parties for marketing purposes.",
         },
         {
           heading: "Data Retention",

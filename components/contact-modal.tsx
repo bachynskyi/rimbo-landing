@@ -7,6 +7,7 @@ import { X, CheckCircle } from "lucide-react";
 import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
 import { useContactModal } from "@/contexts/contact-modal-context";
 import type { Dictionary } from "@/lib/dictionaries";
+import { trackMetaEvent } from "@/components/meta-pixel";
 
 function normalizeUkrainianPhone(phone: string): string {
   const digits = phone.replace(/\D/g, "");
@@ -155,6 +156,7 @@ export function ContactModal({ dict }: { dict: Dictionary }) {
       }
 
       setSubmitted(true);
+      trackMetaEvent("Lead", { content_name: plan || "contact" });
     } catch {
       setError(t.submitError);
       turnstileRef.current?.reset();
