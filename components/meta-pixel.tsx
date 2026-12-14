@@ -49,8 +49,9 @@ function loadPixel(id: string) {
   script.src = "https://connect.facebook.net/en_US/fbevents.js";
   document.head.appendChild(script);
 
-  // No automatic event detection or advanced matching: the privacy policy
-  // promises Meta never gets the name, phone or email typed into the form.
+  // No automatic event detection: the privacy policy promises Meta never gets
+  // the name, phone or email typed into the form. Automatic Advanced Matching
+  // is a dataset setting in Events Manager and must stay off there too.
   fbq("set", "autoConfig", false, id);
   fbq("init", id);
 }

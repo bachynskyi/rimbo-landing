@@ -396,7 +396,7 @@ export const dictionaries = {
           question:
             "Чи можете ви зробити мобільний застосунок або інтеграцію під нас?",
           answer:
-            "Так. Крім тарифів ми беремо індивідуальні проєкти: власний мобільний застосунок під вашим брендом, інтеграцію з вашою POS, CRM чи системою бронювання, нестандартну механіку лояльності або доопрацювання під ваш процес. Poster і Alteg.io уже підключені, на тарифі Бізнес є відкритий API, а якщо готового рішення немає — зробимо. Опишіть задачу, і ми оцінимо терміни та вартість.",
+            "Так. Крім тарифів ми беремо індивідуальні проєкти: власний мобільний застосунок під вашим брендом, інтеграцію з вашою POS, CRM чи системою бронювання, нестандартну механіку лояльності або доопрацювання під ваш процес. Poster, Altegio, RO App і Syrve уже підключені, на тарифі Бізнес є відкритий API, а якщо готового рішення немає — зробимо. Опишіть задачу, і ми оцінимо терміни та вартість.",
         },
       ],
     },
@@ -1025,7 +1025,7 @@ export const dictionaries = {
         {
           heading: "Власна каса чи інтеграція з POS: що обрати",
           content:
-            "Власна каса підходить, коли чеків небагато або POS-системи немає взагалі: кав'ярня на один апарат, салон, барбершоп, майстерня, студія. Касир витрачає на операцію дві-три секунди, і це не гальмує чергу.\n\nІнтеграція доречна, коли чеків багато й ви хочете, щоб бонуси нараховувалися з чека автоматично, без жодних дій касира. Для цього є готові інтеграції з [Poster](/integrations/poster), [Alteg.io](/integrations/altegio), [RO App](/integrations/roapp). Власна каса не зникає після підключення інтеграції: нею й далі зручно списувати бонуси, застосовувати купони й гасити сертифікати.\n\nПочинати можна з власної каси вже сьогодні, а інтеграцію підключити пізніше: клієнти, картки, баланси й історія залишаться на місці.",
+            "Власна каса підходить, коли чеків небагато або POS-системи немає взагалі: кав'ярня на один апарат, салон, барбершоп, майстерня, студія. Касир витрачає на операцію дві-три секунди, і це не гальмує чергу.\n\nІнтеграція доречна, коли чеків багато й ви хочете, щоб бонуси нараховувалися з чека автоматично, без жодних дій касира. Для цього є готові інтеграції з [Poster](/integrations/poster), [Altegio](/integrations/altegio), [RO App](/integrations/roapp) і Syrve. Власна каса не зникає після підключення інтеграції: нею й далі зручно списувати бонуси, застосовувати купони й гасити сертифікати.\n\nПочинати можна з власної каси вже сьогодні, а інтеграцію підключити пізніше: клієнти, картки, баланси й історія залишаться на місці.",
         },
         {
           heading: "Запуск за 10 хвилин",
@@ -2282,7 +2282,7 @@ export const dictionaries = {
           question:
             "Can you build a mobile app or a custom integration for us?",
           answer:
-            "Yes. Beyond the plans we take on custom projects: a branded mobile app of your own, an integration with your POS, CRM or booking system, a non-standard loyalty mechanic, or changes built around how you already work. Poster and Alteg.io are already connected and the Business plan includes an open API — and where no ready-made option exists, we build it. Describe what you need and we will scope the timeline and cost.",
+            "Yes. Beyond the plans we take on custom projects: a branded mobile app of your own, an integration with your POS, CRM or booking system, a non-standard loyalty mechanic, or changes built around how you already work. Poster, Altegio, RO App and Syrve are already connected and the Business plan includes an open API — and where no ready-made option exists, we build it. Describe what you need and we will scope the timeline and cost.",
         },
       ],
     },
@@ -2911,7 +2911,7 @@ export const dictionaries = {
         {
           heading: "Built-in checkout or POS integration: which to choose",
           content:
-            "The built-in checkout fits when receipts are few or there is no POS at all: a one-register coffee shop, a salon, a barbershop, a workshop, a studio. The cashier spends two to three seconds per operation, which does not slow the queue.\n\nAn integration makes sense when receipts are many and you want bonuses credited from the receipt automatically, with no cashier action. Ready-made integrations exist for [Poster](/en/integrations/poster), [Alteg.io](/en/integrations/altegio), [RO App](/en/integrations/roapp). The built-in checkout does not go away once an integration is connected: it stays handy for redeeming bonuses, applying coupons and redeeming certificates.\n\nYou can start with the built-in checkout today and connect an integration later: customers, cards, balances and history all stay in place.",
+            "The built-in checkout fits when receipts are few or there is no POS at all: a one-register coffee shop, a salon, a barbershop, a workshop, a studio. The cashier spends two to three seconds per operation, which does not slow the queue.\n\nAn integration makes sense when receipts are many and you want bonuses credited from the receipt automatically, with no cashier action. Ready-made integrations exist for [Poster](/en/integrations/poster), [Altegio](/en/integrations/altegio), [RO App](/en/integrations/roapp) and Syrve. The built-in checkout does not go away once an integration is connected: it stays handy for redeeming bonuses, applying coupons and redeeming certificates.\n\nYou can start with the built-in checkout today and connect an integration later: customers, cards, balances and history all stay in place.",
         },
         {
           heading: "Live in 10 minutes",
