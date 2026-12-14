@@ -247,16 +247,13 @@ export const dictionaries = {
           plan: "growth",
           features: [
             "5 співробітників на точку продажу",
-            "До 5 карток лояльності (штампи) + кастомний дизайн",
-            "[Власна каса](/built-in-checkout): нарахування без інтеграції з POS",
-            "Інтеграція з [RO App](/integrations/roapp)",
-            "Інтеграція SMS-провайдерів",
-            "Рівні лояльності та знижки",
-            "Без обмежень за кількістю активних клієнтів",
-            "Бонусний баланс (кешбек)",
-            "Geo-Push: автоматичні Push поблизу",
-            "Сегментація клієнтів (фільтри за активністю)",
-            "Базова аналітика (LTV, середній чек)",
+            "Картки лояльності з вашим дизайном",
+            "Один тип лояльності на вибір: штампи, кешбек або рівні знижок",
+            "[Вбудована каса](/built-in-checkout), інтеграція не потрібна",
+            "Geo-Push і сегменти клієнтів",
+            "Інтеграції з [Altegio](/integrations/altegio), [Poster](/integrations/poster), [RO App](/integrations/roapp) і SMS-провайдерами",
+            "Аналітика: LTV, середній чек",
+            "Без ліміту активних клієнтів",
           ],
         },
         {
@@ -265,12 +262,11 @@ export const dictionaries = {
           popular: true,
           features: [
             "10 співробітників на точку продажу",
-            "Повна інтеграція з [Poster](/integrations/poster), [Alteg.io](/integrations/altegio)",
-            "Промокоди, сертифікати та ваучери",
-            "Персональні знижки з дедлайном (Trigger-маркетинг)",
+            "Комбінація різних типів лояльності",
+            "Промокоди, сертифікати й ваучери",
+            "Персональні знижки з терміном дії",
             "Автоматичні нагадування клієнтам",
-            "Інтеграція RCS-провайдерів",
-            "Налаштування полів форми реєстрації",
+            "Свої поля у формі реєстрації",
             "Розширена RFM-аналітика",
           ],
         },
@@ -279,12 +275,10 @@ export const dictionaries = {
           plan: "business",
           features: [
             "20 співробітників на точку продажу",
-            // Приховано до підписання угоди з Syrve: розкоментуйте, щоб показати.
-            // "Інтеграція з Syrve",
-            "Власні поля у формі реєстрації",
-            "White Label: повний брендинг без згадок Rimbo",
-            "API доступ для зв'язку з сайтом чи CRM",
-            "Пріоритетна підтримка та допомога з налаштуванням",
+            "Інтеграція з Syrve",
+            "White Label: повністю під вашим брендом",
+            "Доступ до API",
+            "Пріоритетна підтримка й допомога з налаштуванням",
           ],
         },
       ],
@@ -336,7 +330,7 @@ export const dictionaries = {
         {
           question: "Як працює інтеграція з POS?",
           answer:
-            "Rimbo надає API та готові інтеграції з популярними POS- і CRM-системами: Poster, Alteg.io і RO App уже працюють, Syrve, SkyService і Checkbox на підході. Нарахування бонусів відбувається автоматично при закритті замовлення, а без інтеграції достатньо сканування QR-коду.",
+            "Rimbo надає API та готові інтеграції з популярними POS- і CRM-системами: Poster, Altegio, RO App і Syrve уже працюють, SkyService і Checkbox на підході. Нарахування бонусів відбувається автоматично при закритті замовлення, а без інтеграції достатньо сканування QR-коду.",
         },
         {
           question:
@@ -402,7 +396,7 @@ export const dictionaries = {
           question:
             "Чи можете ви зробити мобільний застосунок або інтеграцію під нас?",
           answer:
-            "Так. Крім тарифів ми беремо індивідуальні проєкти: власний мобільний застосунок під вашим брендом, інтеграцію з вашою POS, CRM чи системою бронювання, нестандартну механіку лояльності або доопрацювання під ваш процес. Poster і Alteg.io уже підключені, на тарифі Бізнес є відкритий API, а якщо готового рішення немає — зробимо. Опишіть задачу, і ми оцінимо терміни та вартість.",
+            "Так. Крім тарифів ми беремо індивідуальні проєкти: власний мобільний застосунок під вашим брендом, інтеграцію з вашою POS, CRM чи системою бронювання, нестандартну механіку лояльності або доопрацювання під ваш процес. Poster, Altegio, RO App і Syrve уже підключені, на тарифі Бізнес є відкритий API, а якщо готового рішення немає — зробимо. Опишіть задачу, і ми оцінимо терміни та вартість.",
         },
       ],
     },
@@ -500,7 +494,7 @@ export const dictionaries = {
     // Privacy Policy
     privacy: {
       title: "Політика конфіденційності",
-      lastUpdated: "Дата публікації: 15 лютого 2026 р.",
+      lastUpdated: "Дата оновлення: 14 грудня 2026 р.",
       backLabel: "На головну",
       sections: [
         {
@@ -525,7 +519,7 @@ export const dictionaries = {
         },
         {
           heading: "Треті сторони, що залучаються до обробки",
-          content: "Supabase (Австрія, EU-central-1) — хостинг бази даних та автентифікація.\n\nGoogle Maps API — сервіс визначення місцезнаходження локацій.\n\nApple Wallet / Google Wallet — генерація цифрових перепусток.\n\nMicrosoft Clarity (Microsoft Corporation, США) — опціональний інструмент продуктової аналітики, що записує псевдонімізовані повтори сесій, теплові карти кліків та карти прокручування і допомагає нам виявляти проблеми з юзабіліті. Завантажується лише після згоди з cookie-банером, не створює рекламних профілів і не отримує вашу електронну пошту, телефон чи ім'я. Обробка регулюється стандартним Data Processing Addendum Microsoft для Clarity.\n\nМи не продаємо та не передаємо персональні дані третім сторонам для маркетингових цілей.",
+          content: "Supabase (Австрія, EU-central-1) — хостинг бази даних та автентифікація.\n\nGoogle Maps API — сервіс визначення місцезнаходження локацій.\n\nApple Wallet / Google Wallet — генерація цифрових перепусток.\n\nMicrosoft Clarity (Microsoft Corporation, США) — опціональний інструмент продуктової аналітики, що записує псевдонімізовані повтори сесій, теплові карти кліків та карти прокручування і допомагає нам виявляти проблеми з юзабіліті. Завантажується лише після згоди з cookie-банером, не створює рекламних профілів і не отримує вашу електронну пошту, телефон чи ім'я. Обробка регулюється стандартним Data Processing Addendum Microsoft для Clarity.\n\nMeta Pixel (Meta Platforms Ireland Ltd.) вимірює ефективність нашої реклами у Facebook та Instagram: фіксує перегляди сторінок сайту та факт надсилання заявки. Meta отримує технічні дані браузера (IP-адресу, ідентифікатори cookie, адресу сторінки), але не отримує ім'я, телефон чи електронну пошту із заявки. Обробка регулюється Умовами бізнес-інструментів Meta.\n\nМи не продаємо персональні дані. Окрім Meta Pixel, описаного вище, ми не передаємо персональні дані третім сторонам для маркетингових цілей.",
         },
         {
           heading: "Зберігання даних",
@@ -1031,7 +1025,7 @@ export const dictionaries = {
         {
           heading: "Власна каса чи інтеграція з POS: що обрати",
           content:
-            "Власна каса підходить, коли чеків небагато або POS-системи немає взагалі: кав'ярня на один апарат, салон, барбершоп, майстерня, студія. Касир витрачає на операцію дві-три секунди, і це не гальмує чергу.\n\nІнтеграція доречна, коли чеків багато й ви хочете, щоб бонуси нараховувалися з чека автоматично, без жодних дій касира. Для цього є готові інтеграції з [Poster](/integrations/poster), [Alteg.io](/integrations/altegio), [RO App](/integrations/roapp). Власна каса не зникає після підключення інтеграції: нею й далі зручно списувати бонуси, застосовувати купони й гасити сертифікати.\n\nПочинати можна з власної каси вже сьогодні, а інтеграцію підключити пізніше: клієнти, картки, баланси й історія залишаться на місці.",
+            "Власна каса підходить, коли чеків небагато або POS-системи немає взагалі: кав'ярня на один апарат, салон, барбершоп, майстерня, студія. Касир витрачає на операцію дві-три секунди, і це не гальмує чергу.\n\nІнтеграція доречна, коли чеків багато й ви хочете, щоб бонуси нараховувалися з чека автоматично, без жодних дій касира. Для цього є готові інтеграції з [Poster](/integrations/poster), [Altegio](/integrations/altegio), [RO App](/integrations/roapp) і Syrve. Власна каса не зникає після підключення інтеграції: нею й далі зручно списувати бонуси, застосовувати купони й гасити сертифікати.\n\nПочинати можна з власної каси вже сьогодні, а інтеграцію підключити пізніше: клієнти, картки, баланси й історія залишаться на місці.",
         },
         {
           heading: "Запуск за 10 хвилин",
@@ -1576,7 +1570,7 @@ export const dictionaries = {
         {
           heading: "Часті питання від власників кав'ярень",
           content:
-            "**Чи потрібен гостям окремий додаток?** Ні. Картка додається в Apple Wallet або Google Wallet, які вже стоять на кожному смартфоні. До того ж із картки гість будь-коли відкриває власний кабінет за посиланням: історія візитів, бонуси, купони.\n\n**Що робити з чинними паперовими картками?** Перенесіть прогрес вручну. Гість показує картонку, ви додаєте відповідну кількість штампів у цифрову картку. Тиждень такого обміну, і паперу більше немає.\n\n**Чи працює це з моєю касою?** Інтеграція з [Poster](/integrations/poster) уже працює, Syrve та SkyService на підході. Без інтеграції теж усе працює: сканування займає дві секунди і не змінює касовий процес.",
+            "**Чи потрібен гостям окремий додаток?** Ні. Картка додається в Apple Wallet або Google Wallet, які вже стоять на кожному смартфоні. До того ж із картки гість будь-коли відкриває власний кабінет за посиланням: історія візитів, бонуси, купони.\n\n**Що робити з чинними паперовими картками?** Перенесіть прогрес вручну. Гість показує картонку, ви додаєте відповідну кількість штампів у цифрову картку. Тиждень такого обміну, і паперу більше немає.\n\n**Чи працює це з моєю касою?** Інтеграції з [Poster](/integrations/poster) і Syrve уже працюють, SkyService на підході. Без інтеграції теж усе працює: сканування займає дві секунди і не змінює касовий процес.",
         },
         {
           heading: "Спробуйте безкоштовно",
@@ -2139,16 +2133,13 @@ export const dictionaries = {
           plan: "growth",
           features: [
             "5 staff members per location",
-            "Up to 5 loyalty cards (stamps) + custom design",
-            "[Built-in checkout](/en/built-in-checkout): accrual with no POS integration",
-            "[RO App](/en/integrations/roapp) integration",
-            "SMS provider integrations",
-            "Loyalty tiers and discounts",
-            "No limits on active customers",
-            "Bonus balance (cashback)",
-            "Geo-Push: automatic push nearby",
-            "Customer segmentation (activity filters)",
-            "Basic analytics (LTV, average check)",
+            "Loyalty cards in your own design",
+            "One loyalty type of your choice: stamps, cashback or discount tiers",
+            "[Built-in checkout](/en/built-in-checkout), no integration needed",
+            "Geo-Push and customer segments",
+            "Integrations with [Altegio](/en/integrations/altegio), [Poster](/en/integrations/poster), [RO App](/en/integrations/roapp) and SMS providers",
+            "Analytics: LTV, average check",
+            "No limit on active customers",
           ],
         },
         {
@@ -2157,12 +2148,11 @@ export const dictionaries = {
           popular: true,
           features: [
             "10 staff members per location",
-            "Full integration with [Poster](/en/integrations/poster), [Alteg.io](/en/integrations/altegio)",
+            "Several loyalty types combined",
             "Promo codes, gift certificates and vouchers",
-            "Personal discounts with deadlines (trigger marketing)",
+            "Personal discounts with an expiry date",
             "Automatic customer reminders",
-            "RCS provider integrations",
-            "Configurable sign-up form fields",
+            "Your own sign-up form fields",
             "Advanced RFM analytics",
           ],
         },
@@ -2171,11 +2161,9 @@ export const dictionaries = {
           plan: "business",
           features: [
             "20 staff members per location",
-            // Hidden until the Syrve agreement is signed: uncomment to show.
-            // "Syrve integration",
-            "Custom sign-up form fields",
-            "White Label: full branding with no Rimbo mentions",
-            "API access to connect your site or CRM",
+            "Syrve integration",
+            "White Label: fully under your brand",
+            "API access",
             "Priority support and setup assistance",
           ],
         },
@@ -2228,7 +2216,7 @@ export const dictionaries = {
         {
           question: "How does POS integration work?",
           answer:
-            "Rimbo provides an API and ready-made integrations with popular POS and CRM systems: Poster, Alteg.io and RO App are live, with Syrve, SkyService and Checkbox on the way. Bonuses accrue automatically when an order is closed, and without an integration a QR scan is all it takes.",
+            "Rimbo provides an API and ready-made integrations with popular POS and CRM systems: Poster, Altegio, RO App and Syrve are live, with SkyService and Checkbox on the way. Bonuses accrue automatically when an order is closed, and without an integration a QR scan is all it takes.",
         },
         {
           question:
@@ -2294,7 +2282,7 @@ export const dictionaries = {
           question:
             "Can you build a mobile app or a custom integration for us?",
           answer:
-            "Yes. Beyond the plans we take on custom projects: a branded mobile app of your own, an integration with your POS, CRM or booking system, a non-standard loyalty mechanic, or changes built around how you already work. Poster and Alteg.io are already connected and the Business plan includes an open API — and where no ready-made option exists, we build it. Describe what you need and we will scope the timeline and cost.",
+            "Yes. Beyond the plans we take on custom projects: a branded mobile app of your own, an integration with your POS, CRM or booking system, a non-standard loyalty mechanic, or changes built around how you already work. Poster, Altegio, RO App and Syrve are already connected and the Business plan includes an open API — and where no ready-made option exists, we build it. Describe what you need and we will scope the timeline and cost.",
         },
       ],
     },
@@ -2392,7 +2380,7 @@ export const dictionaries = {
     // Privacy Policy
     privacy: {
       title: "Privacy Policy",
-      lastUpdated: "Publication date: February 15, 2026",
+      lastUpdated: "Last updated: December 14, 2026",
       backLabel: "Back to home",
       sections: [
         {
@@ -2417,7 +2405,7 @@ export const dictionaries = {
         },
         {
           heading: "Third-Party Processors",
-          content: "Supabase (Austria, EU-central-1) — database hosting and authentication.\n\nGoogle Maps API — location services.\n\nApple Wallet / Google Wallet — digital pass generation.\n\nMicrosoft Clarity (Microsoft Corporation, United States) — optional product-analytics tool that records pseudonymised session replays, click heatmaps, and scroll maps to help us identify usability issues. Loaded only after consent via the cookie banner; does not build advertising profiles and does not receive your email, phone, or name. Processing is governed by Microsoft's standard Data Processing Addendum for Clarity.\n\nWe do not sell or share personal data with third parties for marketing purposes.",
+          content: "Supabase (Austria, EU-central-1) — database hosting and authentication.\n\nGoogle Maps API — location services.\n\nApple Wallet / Google Wallet — digital pass generation.\n\nMicrosoft Clarity (Microsoft Corporation, United States) — optional product-analytics tool that records pseudonymised session replays, click heatmaps, and scroll maps to help us identify usability issues. Loaded only after consent via the cookie banner; does not build advertising profiles and does not receive your email, phone, or name. Processing is governed by Microsoft's standard Data Processing Addendum for Clarity.\n\nMeta Pixel (Meta Platforms Ireland Ltd.) measures how our Facebook and Instagram ads perform: it records site page views and that a contact request was sent. Meta receives technical browser data (IP address, cookie identifiers, page address) but not the name, phone or email from the request. Processing is governed by the Meta Business Tools Terms.\n\nWe do not sell personal data. Apart from the Meta Pixel described above, we do not share personal data with third parties for marketing purposes.",
         },
         {
           heading: "Data Retention",
@@ -2923,7 +2911,7 @@ export const dictionaries = {
         {
           heading: "Built-in checkout or POS integration: which to choose",
           content:
-            "The built-in checkout fits when receipts are few or there is no POS at all: a one-register coffee shop, a salon, a barbershop, a workshop, a studio. The cashier spends two to three seconds per operation, which does not slow the queue.\n\nAn integration makes sense when receipts are many and you want bonuses credited from the receipt automatically, with no cashier action. Ready-made integrations exist for [Poster](/en/integrations/poster), [Alteg.io](/en/integrations/altegio), [RO App](/en/integrations/roapp). The built-in checkout does not go away once an integration is connected: it stays handy for redeeming bonuses, applying coupons and redeeming certificates.\n\nYou can start with the built-in checkout today and connect an integration later: customers, cards, balances and history all stay in place.",
+            "The built-in checkout fits when receipts are few or there is no POS at all: a one-register coffee shop, a salon, a barbershop, a workshop, a studio. The cashier spends two to three seconds per operation, which does not slow the queue.\n\nAn integration makes sense when receipts are many and you want bonuses credited from the receipt automatically, with no cashier action. Ready-made integrations exist for [Poster](/en/integrations/poster), [Altegio](/en/integrations/altegio), [RO App](/en/integrations/roapp) and Syrve. The built-in checkout does not go away once an integration is connected: it stays handy for redeeming bonuses, applying coupons and redeeming certificates.\n\nYou can start with the built-in checkout today and connect an integration later: customers, cards, balances and history all stay in place.",
         },
         {
           heading: "Live in 10 minutes",
@@ -3468,7 +3456,7 @@ export const dictionaries = {
         {
           heading: "Questions coffee shop owners ask",
           content:
-            "**Do guests need a separate app?** No. The card goes into Apple Wallet or Google Wallet, which are already on every smartphone. And from the card the guest can open their personal cabinet at any time: visit history, bonuses, coupons.\n\n**What about the paper cards already in circulation?** Transfer the progress manually. The guest shows the cardboard, you add the matching number of stamps to the digital card. A week of swapping and the paper is gone.\n\n**Does it work with my till?** The [Poster](/en/integrations/poster) integration is live, Syrve and SkyService are on the way. It also works with no integration at all: a scan takes two seconds and changes nothing in the checkout flow.",
+            "**Do guests need a separate app?** No. The card goes into Apple Wallet or Google Wallet, which are already on every smartphone. And from the card the guest can open their personal cabinet at any time: visit history, bonuses, coupons.\n\n**What about the paper cards already in circulation?** Transfer the progress manually. The guest shows the cardboard, you add the matching number of stamps to the digital card. A week of swapping and the paper is gone.\n\n**Does it work with my till?** The [Poster](/en/integrations/poster) and Syrve integrations are live, SkyService is on the way. It also works with no integration at all: a scan takes two seconds and changes nothing in the checkout flow.",
         },
         {
           heading: "Try it free",

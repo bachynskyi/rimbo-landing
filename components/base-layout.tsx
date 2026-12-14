@@ -1,5 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import { ClarityAnalytics } from "./clarity";
+import { MetaPixel } from "./meta-pixel";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -52,6 +53,7 @@ export function BaseLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <ClarityAnalytics />
+        <MetaPixel />
         {children}
       </body>
     </html>
