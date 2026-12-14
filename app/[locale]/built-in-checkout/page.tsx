@@ -46,6 +46,7 @@ export default async function Page({
       />
       <LegalPage
         title={dict.builtInCheckout.title}
+        cover={{ src: "/articles/built-in-checkout/cover_en.webp", alt: "Rimbo Scanner" }}
         lastUpdated={dict.builtInCheckout.lastUpdated}
         sections={dict.builtInCheckout.sections}
         homeHref={`/${locale}`}

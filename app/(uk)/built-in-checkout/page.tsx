@@ -40,6 +40,7 @@ export default function Page() {
       />
       <LegalPage
         title={dict.builtInCheckout.title}
+        cover={{ src: "/articles/built-in-checkout/cover_uk.webp", alt: "Rimbo Scanner" }}
         lastUpdated={dict.builtInCheckout.lastUpdated}
         sections={dict.builtInCheckout.sections}
         homeHref="/"
