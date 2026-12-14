@@ -330,7 +330,7 @@ export const dictionaries = {
         {
           question: "Як працює інтеграція з POS?",
           answer:
-            "Rimbo надає API та готові інтеграції з популярними POS- і CRM-системами: Poster, Alteg.io і RO App уже працюють, Syrve, SkyService і Checkbox на підході. Нарахування бонусів відбувається автоматично при закритті замовлення, а без інтеграції достатньо сканування QR-коду.",
+            "Rimbo надає API та готові інтеграції з популярними POS- і CRM-системами: Poster, Altegio, RO App і Syrve уже працюють, SkyService і Checkbox на підході. Нарахування бонусів відбувається автоматично при закритті замовлення, а без інтеграції достатньо сканування QR-коду.",
         },
         {
           question:
@@ -1570,7 +1570,7 @@ export const dictionaries = {
         {
           heading: "Часті питання від власників кав'ярень",
           content:
-            "**Чи потрібен гостям окремий додаток?** Ні. Картка додається в Apple Wallet або Google Wallet, які вже стоять на кожному смартфоні. До того ж із картки гість будь-коли відкриває власний кабінет за посиланням: історія візитів, бонуси, купони.\n\n**Що робити з чинними паперовими картками?** Перенесіть прогрес вручну. Гість показує картонку, ви додаєте відповідну кількість штампів у цифрову картку. Тиждень такого обміну, і паперу більше немає.\n\n**Чи працює це з моєю касою?** Інтеграція з [Poster](/integrations/poster) уже працює, Syrve та SkyService на підході. Без інтеграції теж усе працює: сканування займає дві секунди і не змінює касовий процес.",
+            "**Чи потрібен гостям окремий додаток?** Ні. Картка додається в Apple Wallet або Google Wallet, які вже стоять на кожному смартфоні. До того ж із картки гість будь-коли відкриває власний кабінет за посиланням: історія візитів, бонуси, купони.\n\n**Що робити з чинними паперовими картками?** Перенесіть прогрес вручну. Гість показує картонку, ви додаєте відповідну кількість штампів у цифрову картку. Тиждень такого обміну, і паперу більше немає.\n\n**Чи працює це з моєю касою?** Інтеграції з [Poster](/integrations/poster) і Syrve уже працюють, SkyService на підході. Без інтеграції теж усе працює: сканування займає дві секунди і не змінює касовий процес.",
         },
         {
           heading: "Спробуйте безкоштовно",
@@ -2216,7 +2216,7 @@ export const dictionaries = {
         {
           question: "How does POS integration work?",
           answer:
-            "Rimbo provides an API and ready-made integrations with popular POS and CRM systems: Poster, Alteg.io and RO App are live, with Syrve, SkyService and Checkbox on the way. Bonuses accrue automatically when an order is closed, and without an integration a QR scan is all it takes.",
+            "Rimbo provides an API and ready-made integrations with popular POS and CRM systems: Poster, Altegio, RO App and Syrve are live, with SkyService and Checkbox on the way. Bonuses accrue automatically when an order is closed, and without an integration a QR scan is all it takes.",
         },
         {
           question:
@@ -3456,7 +3456,7 @@ export const dictionaries = {
         {
           heading: "Questions coffee shop owners ask",
           content:
-            "**Do guests need a separate app?** No. The card goes into Apple Wallet or Google Wallet, which are already on every smartphone. And from the card the guest can open their personal cabinet at any time: visit history, bonuses, coupons.\n\n**What about the paper cards already in circulation?** Transfer the progress manually. The guest shows the cardboard, you add the matching number of stamps to the digital card. A week of swapping and the paper is gone.\n\n**Does it work with my till?** The [Poster](/en/integrations/poster) integration is live, Syrve and SkyService are on the way. It also works with no integration at all: a scan takes two seconds and changes nothing in the checkout flow.",
+            "**Do guests need a separate app?** No. The card goes into Apple Wallet or Google Wallet, which are already on every smartphone. And from the card the guest can open their personal cabinet at any time: visit history, bonuses, coupons.\n\n**What about the paper cards already in circulation?** Transfer the progress manually. The guest shows the cardboard, you add the matching number of stamps to the digital card. A week of swapping and the paper is gone.\n\n**Does it work with my till?** The [Poster](/en/integrations/poster) and Syrve integrations are live, SkyService is on the way. It also works with no integration at all: a scan takes two seconds and changes nothing in the checkout flow.",
         },
         {
           heading: "Try it free",
