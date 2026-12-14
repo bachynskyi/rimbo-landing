@@ -1006,7 +1006,7 @@ export const dictionaries = {
             alt: "Три екрани Rimbo Scanner: сканування QR-коду клієнта, введення суми чека, чек збережено",
             caption: "Одне сканування: QR клієнта, сума чека, і бонуси вже на картці",
             width: 1200,
-            height: 760,
+            height: 680,
           },
         },
         {
@@ -2913,7 +2913,7 @@ export const dictionaries = {
             alt: "Three Rimbo Scanner screens: scanning the customer QR code, entering the receipt total, receipt saved",
             caption: "One scan: customer QR, receipt total, and the bonuses are already on the card",
             width: 1200,
-            height: 760,
+            height: 680,
           },
         },
         {
@@ -2928,7 +2928,7 @@ export const dictionaries = {
           image: {
             src: "/articles/built-in-checkout/checkout_en.webp",
             alt: "Customer screen in Rimbo Scanner with coupons, stamp cards, bonus redemption and the amount to pay",
-            caption: "After the scan the cashier sees the customer’s coupons, stamp cards and bonus balance",
+            caption: "After the scan the cashier sees the customer's coupons, stamp cards and bonus balance",
             width: 1200,
             height: 760,
           },
