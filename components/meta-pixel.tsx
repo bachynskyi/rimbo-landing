@@ -8,6 +8,8 @@ type Fbq = ((...args: unknown[]) => void) & {
   queue: unknown[];
   loaded: boolean;
   version: string;
+  disablePushState?: boolean;
+  allowDuplicatePageViews?: boolean;
   push: Fbq;
 };
 
@@ -34,6 +36,11 @@ function loadPixel(id: string) {
   fbq.loaded = true;
   fbq.version = "2.0";
   fbq.queue = [];
+  // PageView is sent from MetaPixel on pathname changes; fbevents.js would
+  // otherwise hook pushState itself (counting #anchor clicks) and drop our
+  // repeat PageViews within one page load.
+  fbq.disablePushState = true;
+  fbq.allowDuplicatePageViews = true;
   window.fbq = fbq;
   window._fbq = fbq;
 
@@ -42,6 +49,9 @@ function loadPixel(id: string) {
   script.src = "https://connect.facebook.net/en_US/fbevents.js";
   document.head.appendChild(script);
 
+  // No automatic event detection or advanced matching: the privacy policy
+  // promises Meta never gets the name, phone or email typed into the form.
+  fbq("set", "autoConfig", false, id);
   fbq("init", id);
 }
 
