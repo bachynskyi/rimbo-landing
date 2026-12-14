@@ -16,6 +16,13 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/built-in-checkout`,
     siteName: SITE_NAME,
     type: "article",
+    images: [
+      {
+        url: `${SITE_URL}/covers/built-in-checkout.png`,
+        width: 1200,
+        height: 630,
+      },
+    ],
   },
 };
 
@@ -27,6 +34,7 @@ export default function Page() {
         description={dict.builtInCheckout.metaDescription}
         url={`${SITE_URL}/built-in-checkout`}
         datePublished="2026-11-03"
+        image={`${SITE_URL}/covers/built-in-checkout.png`}
         locale="uk"
       />
       <BreadcrumbSchema
@@ -40,6 +48,7 @@ export default function Page() {
       />
       <LegalPage
         title={dict.builtInCheckout.title}
+        cover={{ src: "/articles/built-in-checkout/cover_uk.webp", alt: dict.builtInCheckout.title }}
         lastUpdated={dict.builtInCheckout.lastUpdated}
         sections={dict.builtInCheckout.sections}
         homeHref="/"

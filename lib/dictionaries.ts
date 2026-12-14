@@ -1001,6 +1001,13 @@ export const dictionaries = {
           heading: "Як це працює на касі: одне сканування",
           content:
             "Клієнт відкриває картку Rimbo в Apple Wallet або Google Wallet і показує екран. Касир відкриває касу Rimbo на своєму телефоні чи планшеті та сканує QR-код камерою. Ідентифікація займає секунду: жодних номерів телефону вголос, жодних анкет і пошуку в базі.\n\nНа екрані касира одразу з'являється профіль клієнта: баланс бонусів, поточний рівень і персональна знижка, прогрес штамп-картки, активні купони. Далі касир вибирає дію й підтверджує її. Картка в телефоні клієнта оновлюється за кілька секунд, і він бачить новий штамп або баланс ще біля каси.\n\nЯкщо в клієнта ще немає картки, він сканує ваш QR-код на касі чи тейбл-тенті, додає картку в Wallet за пів хвилини й одразу отримує перший штамп або [вітальний бонус](/welcome-bonus).",
+          image: {
+            src: "/articles/built-in-checkout/steps_uk.webp",
+            alt: "Три екрани Rimbo Scanner: сканування QR-коду клієнта, введення суми чека, чек збережено",
+            caption: "Одне сканування: QR клієнта, сума чека, і бонуси вже на картці",
+            width: 1200,
+            height: 680,
+          },
         },
         {
           heading: "Нарахування: штампи та бонуси за суму чека",
@@ -1011,11 +1018,25 @@ export const dictionaries = {
           heading: "Списання бонусів, купони, промокоди й сертифікати",
           content:
             "Списання. Після сканування касир бачить баланс і вказує, скільки бонусів клієнт хоче витратити. Rimbo списує їх і показує суму, яку клієнт доплачує.\n\nКупони та персональні знижки. Якщо в клієнта є активний купон, наприклад на день народження або «повернення» після 60 днів тиші, каса показує його одразу після сканування. Касир застосовує купон одним натисканням, і він гасне, щоб не спрацював двічі.\n\nПромокоди. Клієнт називає код, касир вводить його в касі, і Rimbo сам перевіряє термін дії, ліміт використань та умови кампанії. Жодних «а він точно ще діє?».\n\nПодарункові сертифікати. Сертифікат має власний QR-код: касир сканує його й гасить, а Rimbo записує погашення в історію. Промокоди й сертифікати доступні на тарифі Профі й вище.",
+          image: {
+            src: "/articles/built-in-checkout/checkout_uk.webp",
+            alt: "Екран клієнта в Rimbo Scanner з купонами, штамп-картками, списанням бонусів і сумою до сплати",
+            caption: "Після сканування касир бачить купони, штамп-картки й баланс бонусів клієнта",
+            width: 1200,
+            height: 760,
+          },
         },
         {
           heading: "Обладнання не потрібне: достатньо смартфона або планшета",
           content:
-            "Касі Rimbo не потрібні сканери, термінали чи окремий комп'ютер. Вона працює в браузері на будь-якому телефоні з камерою: на особистому смартфоні бариста, на планшеті біля каси або на старому телефоні, який лежить у шухляді. Для салону чи кав'ярні це нуль витрат на обладнання на старті.\n\nКасу можна додати на головний екран, і тоді вона відкривається одним натисканням, як звичайний застосунок. Кожен працівник заходить під власним акаунтом із тим рівнем доступу, який ви йому дали: касир нараховує й списує, адміністратор додатково бачить статистику й налаштування.",
+            "Касі Rimbo не потрібні сканери, термінали чи окремий комп'ютер. Вона працює в браузері на будь-якому телефоні з камерою: на особистому смартфоні бариста, на планшеті біля каси або на старому телефоні, який лежить у шухляді. Для салону чи кав'ярні це нуль витрат на обладнання на старті.\n\nКасу можна додати на головний екран, і тоді вона відкривається одним натисканням, як звичайний застосунок. Кожен працівник заходить під власним акаунтом із тим рівнем доступу, який ви йому дали: касир нараховує й списує, адміністратор додатково бачить статистику й налаштування.\n\nЯкщо зручніше окремий застосунок, встановіть Rimbo Scanner: він є для iPhone і iPad в [App Store](https://apps.apple.com/ua/app/rimbo-scanner/id6840760088), а також для Android. Це та сама каса з власною цифровою клавіатурою, а на планшеті вона ділиться на дві панелі.",
+          image: {
+            src: "/articles/built-in-checkout/devices_uk.webp",
+            alt: "Rimbo Scanner на iPad і на Android-смартфоні",
+            caption: "Та сама каса на планшеті й на смартфоні",
+            width: 1200,
+            height: 660,
+          },
         },
         {
           heading: "Кілька точок продажу й кілька кас",
@@ -2887,6 +2908,13 @@ export const dictionaries = {
           heading: "How it works at the counter: one scan",
           content:
             "The customer opens their Rimbo card in Apple Wallet or Google Wallet and shows the screen. The cashier opens the Rimbo checkout on their phone or tablet and scans the QR code with the camera. Identification takes a second: no phone numbers said out loud, no forms, no searching the database.\n\nThe customer's profile appears on the cashier's screen right away: bonus balance, current tier and personal discount, stamp card progress, active coupons. The cashier picks an action and confirms it. The card on the customer's phone updates within seconds, so they see the new stamp or balance while still at the counter.\n\nIf the customer has no card yet, they scan your QR code at the counter or on a table tent, add the card to Wallet in half a minute and immediately get their first stamp or a [welcome bonus](/en/welcome-bonus).",
+          image: {
+            src: "/articles/built-in-checkout/steps_en.webp",
+            alt: "Three Rimbo Scanner screens: scanning the customer QR code, entering the receipt total, receipt saved",
+            caption: "One scan: customer QR, receipt total, and the bonuses are already on the card",
+            width: 1200,
+            height: 680,
+          },
         },
         {
           heading: "Accrual: stamps and bonuses from the receipt amount",
@@ -2897,11 +2925,25 @@ export const dictionaries = {
           heading: "Redemption, coupons, promo codes and gift certificates",
           content:
             "Redemption. After the scan the cashier sees the balance and enters how many bonuses the customer wants to spend. Rimbo deducts them and shows the amount left to pay.\n\nCoupons and personal discounts. If the customer has an active coupon, say a birthday one or a win-back coupon after 60 quiet days, the checkout shows it right after the scan. The cashier applies it with one tap and it is marked used, so it cannot fire twice.\n\nPromo codes. The customer says the code, the cashier types it into the checkout and Rimbo checks the expiry, the usage limit and the campaign conditions itself. No more \"is it still valid?\".\n\nGift certificates. A certificate has its own QR code: the cashier scans it and redeems it, and Rimbo records the redemption in the history. Promo codes and certificates are available on the Pro plan and above.",
+          image: {
+            src: "/articles/built-in-checkout/checkout_en.webp",
+            alt: "Customer screen in Rimbo Scanner with coupons, stamp cards, bonus redemption and the amount to pay",
+            caption: "After the scan the cashier sees the customer's coupons, stamp cards and bonus balance",
+            width: 1200,
+            height: 760,
+          },
         },
         {
           heading: "No hardware needed: a smartphone or tablet is enough",
           content:
-            "The Rimbo checkout needs no scanners, terminals or a separate computer. It runs in the browser on any phone with a camera: the barista's own smartphone, a tablet by the till or an old phone from the drawer. For a salon or a coffee shop that means zero hardware cost at launch.\n\nThe checkout can be added to the home screen, so it opens with one tap like a regular app. Every staff member signs in with their own account and the access level you gave them: a cashier credits and redeems, an admin also sees statistics and settings.",
+            "The Rimbo checkout needs no scanners, terminals or a separate computer. It runs in the browser on any phone with a camera: the barista's own smartphone, a tablet by the till or an old phone from the drawer. For a salon or a coffee shop that means zero hardware cost at launch.\n\nThe checkout can be added to the home screen, so it opens with one tap like a regular app. Every staff member signs in with their own account and the access level you gave them: a cashier credits and redeems, an admin also sees statistics and settings.\n\nIf you prefer a dedicated app, install Rimbo Scanner: it is available for iPhone and iPad on the [App Store](https://apps.apple.com/ua/app/rimbo-scanner/id6840760088) and for Android. It is the same checkout with its own numeric keypad, split into two panes on a tablet.",
+          image: {
+            src: "/articles/built-in-checkout/devices_en.webp",
+            alt: "Rimbo Scanner on an iPad and on an Android phone",
+            caption: "The same checkout on a tablet and on a phone",
+            width: 1200,
+            height: 660,
+          },
         },
         {
           heading: "Several locations and several tills",
