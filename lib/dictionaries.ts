@@ -732,58 +732,86 @@ export const dictionaries = {
       title:
         "Програма лояльності для Altegio: автоматичне нарахування бонусів, знижки та цифрові картки клієнтів",
       metaDescription:
-        "Rimbo підключається до Altegio за 5 хвилин: автоматичні бонуси після кожного візиту, синхронізація знижок та картки в Apple і Google Wallet.",
-      lastUpdated: "Опубліковано: 12 травня 2026 р.",
+        "Rimbo підключається до Altegio за 5 хвилин: бонуси та штампи після кожного оплаченого візиту, знижки просто в записі та картки в Apple і Google Wallet.",
+      lastUpdated: "Оновлено: 30 грудня 2026 р.",
       sections: [
         {
           heading: "Чому вбудована лояльність Altegio закриває не всі потреби",
           content:
-            "Altegio працює як потужна платформа для онлайн-запису, CRM та фінансів салонів краси, барбершопів і клінік. Її вбудована програма лояльності справді працює: дисконтні картки, бонусні рахунки, абонементи. Але для зростання бізнесу цього часто замало.\n\nКлієнт не має зручної цифрової картки в Apple Wallet чи Google Wallet, тому забуває про вашу програму. Немає push-сповіщень, коли він поруч або коли картку заповнено. Немає реферальної механіки, купонів з обмеженням за часом, RFM-сегментації клієнтів.\n\nЗалучити нового клієнта в 5 разів дорожче, ніж утримати наявного. Тому власники салонів, перукарень та кав'ярень будують поверх Altegio повноцінну систему утримання, і саме цю задачу закриває інтеграція Rimbo.",
+            "Altegio працює як потужна платформа для онлайн-запису, CRM та фінансів салонів краси, барбершопів і клінік. Її вбудована програма лояльності справді працює: дисконтні картки, бонусні рахунки, абонементи. Але для зростання бізнесу цього часто замало.\n\nКлієнт не має зручної цифрової картки в Apple Wallet чи Google Wallet, тому забуває про вашу програму. Немає push-сповіщень, коли він поруч або коли картку заповнено. Немає реферальної механіки, купонів з обмеженням за часом, RFM-сегментації клієнтів.\n\nЗалучити нового клієнта в 5 разів дорожче, ніж утримати наявного. Тому власники салонів і барбершопів будують поверх Altegio повноцінну систему утримання, і саме цю задачу закриває інтеграція Rimbo.",
         },
         {
           heading: "Як працює інтеграція Rimbo з Altegio",
           content:
-            "Rimbo підключається до Altegio через офіційний API та вебхуки. Як тільки візит у журналі Altegio завершується (статус «прийшов»), Altegio миттєво надсилає подію в Rimbo. Бонуси нараховуються на гаманець клієнта, штамп додається до картки, а оновлений баланс надсилається в Apple Wallet і Google Wallet, без жодних дій менеджера.\n\nКоли менеджер зберігає чек у Rimbo, інтеграція робить зворотну роботу: завершує запис у Altegio, проставляє знижку, додає коментар з підсумком (бонуси, штампи, спосіб оплати) і списує бонуси з рідної картки лояльності Altegio, якщо її налаштовано.\n\nВся синхронізація працює двосторонньо, у реальному часі, з ідемпотентністю проти дублів.",
+            "Rimbo підключається до Altegio як застосунок: ви встановлюєте його у свій салон і підтверджуєте дозволи. Відтоді Altegio сам повідомляє Rimbo про кожну зміну візиту.\n\nПеред оплатою адміністратор сканує картку клієнта в Rimbo, обирає запис і застосовує купони, бонуси та знижку рівня. Rimbo записує нову ціну послуг просто в запис Altegio. Оплату ви приймаєте в Altegio, як і раніше.\n\nБонуси та штампи Rimbo нараховує лише тоді, коли візит в Altegio позначено як «прийшов» і повністю оплачено. Сканувати картку для цього не обов'язково: клієнта Rimbo система впізнає і за номером телефону в записі. Після нарахування оновлюється картка клієнта в Apple Wallet чи Google Wallet.",
         },
         {
           heading: "Повний набір інструментів лояльності Rimbo, які підключаються до Altegio",
           content:
-            "Інтеграція активує всі механіки Rimbo одночасно, без окремих налаштувань:\n\n• Бонуси (🪙): відсоток від суми кожного завершеного візиту з гнучким терміном дії.\n\n• Кешбек: той самий рушій з інтерфейсом «повернення коштів», зручний для кав'ярень і рітейлу.\n\n• Штамп-картки: «N візитів = подарунок», автоматично інкрементуються після кожного візиту.\n\n• Постійні знижки: персональний %, який Rimbo пушить назад у профіль клієнта Altegio.\n\n• Спеціальні знижки: акції з вікнами дії, які перекривають постійні (пріоритет: спеціальна → персональна → рівнева).\n\n• Рівні лояльності: тарифні щаблі, що відкриваються за сумою витрат або кількістю візитів.\n\n• Промокоди: одноразові або кампанійні коди для залучення та реактивації.\n\n• Купони: точкові нагороди з happy-hours, прив'язкою до конкретних позицій і бонусними винагородами.\n\n• Реферальна програма: «приведи друга» з автоматичним нарахуванням.\n\nУсі механіки живуть в одному гаманці клієнта, одному push-каналі та одній картці Apple/Google Wallet.",
+            "Ви вмикаєте потрібні механіки в Rimbo, а інтеграція застосовує їх до візитів в Altegio:\n\n• Бонуси (🪙): відсоток від суми кожного оплаченого візиту з гнучким терміном дії.\n\n• Кешбек: той самий рушій у звичному для клієнта форматі «повернення коштів».\n\n• Штамп-картки: «N візитів = подарунок», штампи додаються після кожного оплаченого візиту.\n\n• Постійні знижки: персональний %, який Rimbo передає в профіль клієнта Altegio.\n\n• Спеціальні знижки: акції з вікнами дії, які перекривають постійні (пріоритет: спеціальна → персональна → рівнева).\n\n• Рівні лояльності: щаблі, що відкриваються за сумою витрат або кількістю візитів.\n\n• Промокоди: одноразові або кампанійні коди для залучення та реактивації.\n\n• Купони: точкові нагороди з happy-hours, прив'язкою до конкретних послуг і бонусними винагородами.\n\n• Реферальна програма: «приведи друга» з автоматичною винагородою після оплаченого візиту друга.\n\nУсі механіки живуть в одному гаманці клієнта, одному push-каналі та одній картці Apple/Google Wallet.",
+          image: {
+            src: "/integrations/altegio/loyalty-mechanics_uk.webp",
+            alt: "Чотири способи заохотити клієнтів у Rimbo: бонуси, штамп-картки, рівні та купони",
+            caption: "Правила ви налаштовуєте один раз, а Rimbo веде облік для кожного клієнта",
+            width: 1600,
+            height: 900,
+          },
         },
         {
-          heading: "Автоматичне нарахування бонусів у реальному часі",
+          heading: "Автоматичне нарахування бонусів після оплати",
           content:
-            "Як тільки візит у Altegio переходить у статус «завершений», Rimbo отримує вебхук із підписом HMAC і нараховує бонуси за вашою формулою (наприклад, 5% від суми чека). Клієнт бачить нове нарахування в картці Apple Wallet за лічені секунди.\n\nЯкщо чек у Altegio пізніше відредагували, Rimbo перерахує дельту й автоматично скоригує гаманець. Якщо запис скасовано, нараховані бонуси та штамп повернуться назад. Жодних ручних звірок наприкінці зміни.\n\nКожна подія записана з унікальним ідентифікатором, тому повторне надсилання вебхука нічого не дублюватиме. Ваша бонусна каса завжди відповідає касі Altegio до копійки.",
+            "Rimbo чекає на дві умови: візит в Altegio позначено як «прийшов» і рахунок повністю оплачено. Щойно обидві виконано, бонуси нараховуються за вашою формулою (наприклад, 5% від суми візиту), і клієнт бачить їх у своїй картці Wallet. Сама лише зміна статусу або передоплата бонусів не дає.\n\nЯкщо суму оплаченого візиту в Altegio пізніше змінили, Rimbo перерахує різницю й скоригує гаманець. Якщо запис скасовано або видалено, нараховані за нього бонуси та штампи знімаються.\n\nПовторне повідомлення про той самий візит нічого не дублює: за один візит бонуси нараховуються один раз.",
+          image: {
+            src: "/integrations/altegio/paid-visit_uk.webp",
+            alt: "Візит в Altegio завершено й оплачено, Rimbo нарахував бонуси, додав штамп і оновив картку у Wallet",
+            caption: "Клієнт прийшов, візит оплачено в Altegio, і Rimbo сам нараховує винагороду",
+            width: 1600,
+            height: 900,
+          },
         },
         {
           heading: "Штамп-картки, купони та промокоди в дії на Altegio",
           content:
-            "Штамп-картки. Кожен завершений візит автоматично додає штамп до картки клієнта. Щойно заповнено 10 з 10, клієнт отримує push-сповіщення про подарунок, а нова картка стартує сама.\n\nКупони. Створіть купон «−20% на фарбування у вівторок з 10:00 до 14:00». Купон сам активується у happy-hours вікно, прив'язується до конкретних позицій меню та може нараховувати додаткові бонуси. Клієнт відкриває деталі купона прямо з push-сповіщення.\n\nПромокоди. Видайте код «BEAUTY100» у Instagram-кампанії. Клієнт уводить його при скануванні QR-коду, а Rimbo одразу застосовує знижку чи нараховує бонуси. Ідеально для запуску нових послуг або повернення «сплячих» клієнтів.\n\nВсі три механіки живуть поверх вашого журналу Altegio, не змінюючи звичних робочих процесів адміністратора.",
+            "Штамп-картки. Адміністратор один раз видає клієнту картку в Rimbo, і далі кожен оплачений візит додає штампи сам. Штампи можна рахувати за весь візит або лише за вибрані послуги. Щойно заповнено 10 з 10, клієнт отримує push-сповіщення про подарунок, а наступні штампи йдуть уже на нову картку.\n\nКупони. Створіть купон «−20% на фарбування у вівторок з 10:00 до 14:00». Він діє лише у свій час і лише на вибрані послуги, а бонусний купон збільшує нарахування за візит. Адміністратор застосовує купон до запису перед оплатою.\n\nПромокоди. Видайте код «BEAUTY100» у Instagram-кампанії. Клієнт називає його на касі, адміністратор вводить код у Rimbo, і знижка потрапляє в запис Altegio. Ідеально для запуску нових послуг або повернення «сплячих» клієнтів.\n\nКупони, промокоди та заповнені картки гасяться, коли візит оплачено. Якщо запис скасовано до оплати, вони лишаються в клієнта.",
         },
         {
           heading: "Триярусна система знижок: спеціальні → персональні → рівневі",
           content:
-            "У Altegio клієнту можна виставити одну знижку. Rimbo дає три рівні одночасно, і система сама обирає, яка діє «зараз».\n\nРівнева знижка нараховується автоматично, коли клієнт переходить на новий тариф (наприклад, «Срібло» при 5 візитах). Поверх неї можна задати персональну, для VIP-клієнтів. А зверху лягає спеціальна, з вікнами дії: «−15% усім перед 1 вересня».\n\nRimbo обчислює ефективну знижку (special > personal > level) і пушить її назад у профіль клієнта в Altegio. Тому коли менеджер створює новий запис у Altegio, він одразу бачить правильний відсоток біля імені, без жодних таблиць чи нагадувань.",
+            "У Altegio клієнту можна виставити одну знижку. Rimbo дає три рівні одночасно, і система сама обирає, яка діє «зараз».\n\nРівнева знижка вмикається автоматично, коли клієнт переходить на новий рівень (наприклад, «Срібло» при 5 візитах). Для VIP-клієнтів можна задати персональну. А над ними стоїть спеціальна, з вікнами дії: «−15% усім перед 1 вересня».\n\nRimbo обчислює ефективну знижку (спеціальна > персональна > рівнева) і передає її в профіль клієнта в Altegio. Тому новий запис одразу створюється з правильним відсотком. Коли відсоток змінюється, Rimbo оновлює ціни і в уже створених неоплачених записах клієнта на найближчі 60 днів. Знижки, які менеджер поставив вручну, він не чіпає.",
         },
         {
-          heading: "Вибір завершеного візиту, коли у клієнта декілька записів",
+          heading: "Знижки та бонуси просто в записі, навіть коли записів декілька",
           content:
-            "Поширений сценарій у салонах: клієнтка прийшла зранку на манікюр і повернулася ввечері на брови. У Altegio це два окремі записи. У Rimbo при скануванні QR-коду менеджер бачить усі сьогоднішні візити клієнта (активні та вже завершені) і обирає, до якого саме прив'язати чек.\n\nГалочка «Завершити запис» позначає візит як «прийшов» одночасно зі збереженням чека. Менеджер може зняти її, якщо потрібно залишити запис відкритим у журналі Altegio.\n\nПідсумок чека (бонуси, штампи, спосіб оплати) автоматично додається коментарем до запису в Altegio, тому історія клієнта залишається повною з обох боків.",
+            "Поширений сценарій у салонах: клієнтка прийшла зранку на манікюр, а ввечері має брови. У Altegio це два окремі записи. Після сканування QR-коду адміністратор бачить у Rimbo записи клієнтки на сьогодні й завтра та обирає потрібний або кілька одразу. Уже оплачені візити позначено, змінити їх не можна.\n\nДалі він додає купон, промокод чи списання бонусів, бачить суму до сплати й натискає «Застосувати до візиту». Rimbo записує знижки в ціни послуг і лишає підсумок у коментарі до запису. Статус візиту Rimbo не змінює.\n\nОплату адміністратор приймає в Altegio. Бонуси, які клієнт витрачає, списуються з його балансу лише після оплати візиту.",
+          image: {
+            src: "/integrations/altegio/apply-discounts_uk.webp",
+            alt: "Каса Rimbo: вибір запису клієнта, знижка рівня, списання бонусів і сума до сплати в Alteg.io",
+            caption: "Адміністратор обирає запис, застосовує знижки, а оплату приймає в Altegio",
+            width: 1600,
+            height: 900,
+          },
         },
         {
           heading: "Цифрові картки в Apple Wallet та Google Wallet з push-оновленнями",
           content:
-            "Замість пластикової картки клієнт додає віртуальну картку Rimbo в Apple Wallet або Google Wallet одним дотиком. На картці видно баланс бонусів 🪙, прогрес штамп-картки, актуальну знижку та QR-код для сканування.\n\nПісля кожного завершеного візиту в Altegio картка оновлюється сама: телефон показує нове нарахування, а власник Android навіть отримує push безпосередньо в гаманець. \n\nЦе одна картка для всіх ваших механік: бонусів, штампів, купонів і рівнів. Більше про формат читайте у статті https://www.rimbo.com.ua/digital-loyalty-cards.",
+            "Замість пластикової картки клієнт додає віртуальну картку Rimbo в Apple Wallet або Google Wallet одним дотиком. На картці видно баланс бонусів 🪙, прогрес штамп-картки, актуальну знижку та QR-код для сканування.\n\nПісля кожного оплаченого візиту в Altegio картка оновлюється сама, і клієнт бачить нове нарахування у своєму телефоні.\n\nЦе одна картка для всіх ваших механік: бонусів, штампів, купонів і рівнів. Більше про формат читайте у статті https://www.rimbo.com.ua/digital-loyalty-cards.",
+          image: {
+            src: "/integrations/altegio/wallet-card_uk.webp",
+            alt: "Картка лояльності салону у Wallet з балансом бонусів, рівнем, штампами та QR-кодом",
+            caption: "Баланс, штампи та рівень завжди в телефоні клієнта",
+            width: 1600,
+            height: 900,
+          },
         },
         {
           heading: "Програма лояльності для барбершопу: сценарії застосування",
           content:
-            "Класична схема барбершопу «10 стрижок, 11-та безкоштовно» у Rimbo стає цифровою штамп-карткою, що автоматично росте після кожного завершеного запису в Altegio. Бариста чи адміністратор не ставить штамп вручну: система робить це сама.\n\nПоверх стампів додайте бонуси на додаткові послуги (борода, укладання) та кешбек на товари: віск, шампунь, парфум. Спеціальні знижки покривають денні години низького завантаження («−25% з 11:00 до 14:00 у будні»).\n\nРеферальна програма повертає клієнтів через друзів: майстер може видати персональний код запрошення прямо з кабінету Rimbo.",
+            "Класична схема барбершопу «10 стрижок, 11-та безкоштовно» у Rimbo стає цифровою штамп-карткою, що росте після кожного оплаченого візиту в Altegio. Майстер чи адміністратор не ставить штамп вручну: система робить це сама.\n\nПоверх штампів додайте бонуси за всі послуги візиту: стрижку, бороду, укладання. Спеціальні знижки покривають денні години низького завантаження («−25% з 11:00 до 14:00 у будні»).\n\nРеферальна програма приводить нових клієнтів через друзів: клієнт ділиться своїм особистим посиланням і отримує винагороду, коли друг оплатить візит.",
         },
         {
           heading: "Утримання клієнтів у салоні краси: що змінюється з Rimbo",
           content:
-            "Звичайний салон краси на Altegio веде журнал записів і базу клієнтів. Проте без активних інструментів утримання 30–40% першовідвідувачів не повертаються вдруге.\n\nRimbo додає поведінкову RFM-сегментацію: бачить, хто був тричі за квартал, а хто «спить» уже 60 днів. Для кожного сегменту можна налаштувати окрему механіку: VIP отримують персональну знижку, «сплячі» отримують купон на повернення з обмеженим вікном дії, а нові клієнти отримують вітальний бонус.\n\nPush-сповіщення б'ють точково, не як SMS-розсилка по всій базі. Це підвищує повторні візити, не виглядаючи спамом.",
+            "Звичайний салон краси на Altegio веде журнал записів і базу клієнтів. Проте без активних інструментів утримання 30-40% першовідвідувачів не повертаються вдруге.\n\nRimbo додає поведінкову RFM-сегментацію: бачить, хто був тричі за квартал, а хто «спить» уже 60 днів. Для кожного сегменту можна налаштувати окрему механіку: VIP отримують персональну знижку, «сплячі» отримують купон на повернення з обмеженим вікном дії, а нові клієнти отримують вітальний бонус.\n\nPush-сповіщення б'ють точково, не як SMS-розсилка по всій базі. Це підвищує повторні візити, не виглядаючи спамом.",
         },
         {
           heading: "Цифрові картки vs паперові штамп-картки",
@@ -798,17 +826,24 @@ export const dictionaries = {
         {
           heading: "Налаштування інтеграції за 5 кроків",
           content:
-            "1. Зайдіть у Rimbo → «Інтеграції» → Altegio, натисніть «Підключити».\n\n2. Введіть email або телефон і пароль вашого облікового запису Altegio. Rimbo обмінює їх на токен доступу (пароль не зберігається).\n\n3. Вкажіть ID салону (company_id) з адмінки Altegio.\n\n4. Опціонально: оберіть тип картки лояльності Altegio, з якою Rimbo синхронізуватиме баланс. Якщо у вас немає рідної картки в Altegio, пропустіть цей крок.\n\n5. Скопіюйте URL вебхука з Rimbo і вставте його в Altegio → Налаштування → Вебхуки. Натисніть «Перевірити з'єднання», і готово.\n\nВся процедура займає 5 хвилин. Після цього бонуси та штампи нараховуватимуться автоматично при кожному завершеному візиті.",
+            "Потрібні два доступи: адміністратор компанії в Rimbo і право керувати користувачами салону в Altegio. Зазвичай це власник салону.\n\n1. У Rimbo відкрийте «Інтеграції» → Alteg.io і натисніть «Підключити».\n\n2. Відкриється alteg.io. Увійдіть у свій обліковий запис і виберіть філії, які мають працювати з Rimbo.\n\n3. Перевірте назву салону й список дозволів і підтвердьте доступ. Якщо alteg.io пише, що застосунок не проходив перевірку, так і має бути: Rimbo встановлюється за прямим посиланням.\n\n4. На останньому екрані alteg.io натисніть жовту кнопку «Перейти до налаштування». Не «Керувати застосунком»: без цього кроку салон не підключиться, хоча alteg.io вже пише «Підключено».\n\n5. Ви повернетеся в Rimbo. Підтвердьте компанію і точку продажу для кожного салону.\n\nУся процедура займає близько 5 хвилин. Логін, пароль, ID салону чи адресу вебхука вводити в Rimbo не потрібно. Після цього бонуси та штампи нараховуються за кожен оплачений візит.",
+          image: {
+            src: "/integrations/altegio/setup-finish.webp",
+            alt: "Останній екран підключення в alteg.io: жовта кнопка «Перейти до налаштування» обведена червоним",
+            caption: "Крок 4: натисніть жовту кнопку, щоб завершити підключення в Rimbo",
+            width: 1144,
+            height: 660,
+          },
         },
         {
           heading: "Безпека, GDPR і власність клієнтських даних",
           content:
-            "Облікові дані Altegio зберігаються лише як токен доступу, а пароль ніколи не лишається у Rimbo у відкритому вигляді. Вебхуки підписуються HMAC-секретом, який ви будь-якої миті можете перевипустити.\n\nПісля підключення поля з логіном блокуються від випадкового редагування. ID салону можна змінити окремо, не вводячи пароль повторно. Будь-якої миті можна повністю відключити інтеграцію: Rimbo видалить токен і секрет вебхука.\n\nКлієнтські дані належать вам. Rimbo обробляє їх як виконавець у рамках вашого договору з клієнтом, відповідно до GDPR та українського законодавства про захист персональних даних. Бази клієнтів не змішуються між компаніями, експорт даних доступний у будь-який момент.",
+            "Rimbo ніколи не отримує ваш логін і пароль від Altegio: ви входите лише на сайті alteg.io. Перелік дозволів видно до підтвердження.\n\nДоступ надається кожному салону окремо. Rimbo працює лише з тими філіями, у яких ви встановили застосунок, і для кожної використовує власний тимчасовий ключ, що діє годину. Салон підключається тільки після того, як адміністратор компанії підтвердить його в Rimbo.\n\nВідключити інтеграцію можна будь-коли: кнопкою в Rimbo, яка прибирає застосунок із салонів і стирає налаштування, або видаливши застосунок в Altegio.\n\nКлієнтські дані належать вам. Rimbo обробляє їх як виконавець у рамках вашого договору з клієнтом, відповідно до GDPR та українського законодавства про захист персональних даних. Бази клієнтів не змішуються між компаніями, експорт даних доступний у будь-який момент.",
         },
         {
           heading: "Готові почати? Підключіть Rimbo до Altegio безкоштовно",
           content:
-            "Спробуйте інтеграцію на безкоштовному 14-денному пробному періоді. Налаштування займає 5 хвилин, а перші бонуси нараховуються після першого ж завершеного візиту в Altegio.\n\nПочніть на https://rimbo.id → «Інтеграції» → Altegio. Потрібна допомога з налаштуванням? Напишіть на support@rimbo.id, і ми проведемо вас за руку.",
+            "Спробуйте інтеграцію на безкоштовному 14-денному пробному періоді. Підключення займає близько 5 хвилин, а перші бонуси нараховуються після першого ж оплаченого візиту в Altegio.\n\nЩе не маєте компанії в Rimbo? [Залиште заявку](#contact), і ми створимо її та допоможемо з налаштуванням. Уже маєте? Відкрийте https://rimbo.id → «Інтеграції» → Alteg.io. З питаннями пишіть на support@rimbo.id.",
         },
       ],
     },
@@ -1738,7 +1773,7 @@ export const dictionaries = {
         {
           heading: "Міні-FAQ: програма лояльності в барбершопі",
           content:
-            "**Чи потрібно клієнту встановлювати додаток?** Ні. Картка додається в Apple Wallet або Google Wallet за QR-кодом за 30 секунд, а з картки клієнт будь-коли відкриває власний кабінет: історія візитів, бонуси, сертифікати. За [Devlight 2025](https://devlight.io/loyalty-research-2025/), 23,2% українців відмовляються від програми, якщо треба скачати застосунок, тож окремий додаток убив би конверсію.\n\n**Ми працюємо на Altegio. Як це поєднується?** У Rimbo є пряма інтеграція з [Altegio](/integrations/altegio). Після підтвердження візиту дані синхронізуються: в Altegio видно ціну вже зі знижкою програми лояльності та нараховані штампи чи бонуси. Адміністратор працює у звичній системі запису, нічого не дублюючи вручну.\n\n**А якщо запис у нас через EasyWeek?** Інтеграція з EasyWeek у роботі й скоро з'явиться. До того Rimbo працює поверх будь-якої системи запису: сканування QR на касі займає дві секунди.\n\n**Що станеться зі штампами, коли майстер звільниться?** Нічого. Штампи і бонуси 🪙 прив'язані до закладу, а не до майстра. Клієнт бачить свій прогрес у телефоні, отримує ваші push-сповіщення і повертається до барбершопу, а не йде слідом за барбером.",
+            "**Чи потрібно клієнту встановлювати додаток?** Ні. Картка додається в Apple Wallet або Google Wallet за QR-кодом за 30 секунд, а з картки клієнт будь-коли відкриває власний кабінет: історія візитів, бонуси, сертифікати. За [Devlight 2025](https://devlight.io/loyalty-research-2025/), 23,2% українців відмовляються від програми, якщо треба скачати застосунок, тож окремий додаток убив би конверсію.\n\n**Ми працюємо на Altegio. Як це поєднується?** У Rimbo є пряма інтеграція з [Altegio](/integrations/altegio). Адміністратор сканує картку клієнта, і знижка, купон чи списані бонуси потрапляють просто в запис Altegio. Оплату ви приймаєте в Altegio, як і раніше, а бонуси та штампи Rimbo нараховує сам, щойно візит оплачено.\n\n**А якщо запис у нас через EasyWeek?** Інтеграція з EasyWeek у роботі й скоро з'явиться. До того Rimbo працює поверх будь-якої системи запису: сканування QR на касі займає дві секунди.\n\n**Що станеться зі штампами, коли майстер звільниться?** Нічого. Штампи і бонуси 🪙 прив'язані до закладу, а не до майстра. Клієнт бачить свій прогрес у телефоні, отримує ваші push-сповіщення і повертається до барбершопу, а не йде слідом за барбером.",
         },
         {
           heading: "Спробуйте Rimbo: 14 днів безкоштовно для вашого барбершопу",
@@ -1782,7 +1817,7 @@ export const dictionaries = {
         {
           heading: "Міні-FAQ: лояльність у салоні краси",
           content:
-            "**Що робити зі старими пластиковими картками і знижками?** Переведіть їх у рівні: постійні клієнтки одразу отримують Gold чи VIP і зберігають вигоду, але тепер статус підтримується візитами. Ніхто нічого не втрачає, а ви повертаєте контроль над маржею.\n\n**Чи згорають бонуси?** Як налаштуєте. За [Devlight 2025](https://devlight.io/loyalty-research-2025/), 56% клієнтів дратує згоряння бонусів, тому радимо м'який термін (наприклад, 6 місяців) і обов'язковий push-попередження за тиждень: це ще й привід для візиту.\n\n**У нас запис в Altegio, навіщо ще Rimbo?** Altegio закриває запис, а Rimbo додає зверху лояльність. Після підтвердження візиту дані синхронізуються: в Altegio видно ціну зі знижкою і нараховані штампи чи бонуси. Інтеграція з [Altegio](/integrations/altegio) вже працює, EasyWeek на підході, а картки, бонуси 🪙 і push працюють поверх будь-якої системи запису.",
+            "**Що робити зі старими пластиковими картками і знижками?** Переведіть їх у рівні: постійні клієнтки одразу отримують Gold чи VIP і зберігають вигоду, але тепер статус підтримується візитами. Ніхто нічого не втрачає, а ви повертаєте контроль над маржею.\n\n**Чи згорають бонуси?** Як налаштуєте. За [Devlight 2025](https://devlight.io/loyalty-research-2025/), 56% клієнтів дратує згоряння бонусів, тому радимо м'який термін (наприклад, 6 місяців) і обов'язковий push-попередження за тиждень: це ще й привід для візиту.\n\n**У нас запис в Altegio, навіщо ще Rimbo?** Altegio закриває запис, а Rimbo додає зверху лояльність. Знижки й бонуси застосовуються просто до запису, оплату ви приймаєте в Altegio, а після оплати візиту Rimbo сам нараховує бонуси та штампи. Інтеграція з [Altegio](/integrations/altegio) вже працює, EasyWeek на підході, а картки, бонуси 🪙 і push працюють поверх будь-якої системи запису.",
         },
         {
           heading: "14 днів безкоштовно для вашого салону",
@@ -2639,8 +2674,8 @@ export const dictionaries = {
       title:
         "Altegio Loyalty Integration: Automated Bonuses, Discount Sync & Digital Wallet Cards",
       metaDescription:
-        "Connect Rimbo to Altegio in 5 minutes. Automate bonuses after each visit, sync discounts to client profiles, and issue Apple & Google Wallet cards.",
-      lastUpdated: "Published: May 12, 2026",
+        "Connect Rimbo to Altegio in 5 minutes. Bonuses and stamps after every paid visit, discounts right in the appointment, and Apple & Google Wallet cards.",
+      lastUpdated: "Updated: December 30, 2026",
       sections: [
         {
           heading: "Why Altegio's built-in loyalty isn't enough on its own",
@@ -2650,42 +2685,70 @@ export const dictionaries = {
         {
           heading: "How the Rimbo × Altegio integration works",
           content:
-            "Rimbo connects to Altegio through the official API and webhooks. As soon as a visit in the Altegio schedule is marked completed, Altegio sends an event to Rimbo in real time. Bonuses land in the customer's wallet, a stamp is added to their card, and the updated balance is pushed to Apple Wallet and Google Wallet, with zero manager action.\n\nWhen the manager saves a receipt in Rimbo, the integration does the reverse: it completes the appointment in Altegio, applies the discount, adds a summary comment (bonuses, stamps, payment method), and debits the native Altegio loyalty card if one is configured.\n\nThe sync is two-way, real-time, and idempotent: no duplicates, no manual reconciliation.",
+            "Rimbo connects to Altegio as an app: you install it in your salon and approve the permissions. From then on, Altegio tells Rimbo about every change to a visit.\n\nBefore payment, staff scan the customer's card in Rimbo, pick the appointment, and apply coupons, bonuses and the level discount. Rimbo writes the new service prices straight into the Altegio appointment. You take the payment in Altegio, as before.\n\nRimbo adds bonuses and stamps only when the visit is marked as arrived and fully paid in Altegio. Scanning the card is not required for that: Rimbo also recognizes its customers by the phone number in the appointment. After that, the customer's Apple Wallet or Google Wallet card updates.",
         },
         {
           heading: "Every Rimbo loyalty mechanic that plugs into Altegio",
           content:
-            "The integration activates all Rimbo mechanics at once, no extra setup required:\n\n• Bonuses (🪙): percent-of-spend accrual on every completed visit, with flexible expiry.\n\n• Cashback: the same engine reframed as 'money back', perfect for cafés and retail.\n\n• Stamp cards: 'N visits = a reward', auto-incremented after every visit.\n\n• Personal discounts: custom percentages per customer, pushed back to the Altegio client profile.\n\n• Special discounts: time-windowed promotions that override personal and tier discounts (priority: special > personal > level).\n\n• Loyalty tiers: levels unlocked by spend or visit thresholds.\n\n• Promocodes: single-use or campaign codes for acquisition and reactivation.\n\n• Coupons: granular rewards with happy-hours windows, per-item targeting, and bonus payouts.\n\n• Referral program: invite-a-friend mechanics with automatic credit.\n\nEverything lives in one customer wallet, one push channel, and one Apple/Google Wallet pass.",
+            "You switch on the mechanics you need in Rimbo, and the integration applies them to Altegio visits:\n\n• Bonuses (🪙): a percentage of every paid visit, with flexible expiry.\n\n• Cashback: the same engine in the familiar 'money back' format.\n\n• Stamp cards: 'N visits = a reward', with stamps added after every paid visit.\n\n• Personal discounts: custom percentages per customer, passed to the Altegio client profile.\n\n• Special discounts: time-windowed promotions that override personal and level discounts (priority: special > personal > level).\n\n• Loyalty tiers: levels unlocked by spend or visit thresholds.\n\n• Promocodes: single-use or campaign codes for acquisition and reactivation.\n\n• Coupons: granular rewards with happy-hours windows, per-service targeting, and bonus payouts.\n\n• Referral program: invite-a-friend rewards, granted automatically after the friend's paid visit.\n\nEverything lives in one customer wallet, one push channel, and one Apple/Google Wallet pass.",
+          image: {
+            src: "/integrations/altegio/loyalty-mechanics_en.webp",
+            alt: "Four ways to reward clients in Rimbo: bonuses, stamp cards, levels and coupons",
+            caption: "Set up the rules once, and Rimbo keeps count for every client",
+            width: 1600,
+            height: 900,
+          },
         },
         {
-          heading: "Real-time automated bonus accrual",
+          heading: "Automatic bonuses once the visit is paid",
           content:
-            "The moment a visit in Altegio flips to 'completed', Rimbo receives an HMAC-signed webhook and accrues bonuses using your formula (say, 5% of the receipt total). The customer sees the new entry in their Apple Wallet card within seconds.\n\nIf the receipt is later edited in Altegio, Rimbo computes the delta and auto-adjusts the wallet. If the appointment is cancelled, bonuses and stamps are rolled back automatically. No end-of-shift reconciliation.\n\nEvery event is stored with a unique ID, so a re-sent webhook never double-credits. Your bonus ledger stays accurate to the penny against Altegio's.",
+            "Rimbo waits for two things: the visit is marked as arrived in Altegio, and the bill is fully paid. Once both are true, bonuses accrue using your formula (say, 5% of the visit total) and the customer sees them on their Wallet card. A status change alone, or a prepayment, earns nothing.\n\nIf the total of a paid visit is later changed in Altegio, Rimbo calculates the difference and adjusts the wallet. If the appointment is cancelled or deleted, the bonuses and stamps earned for it are taken back.\n\nA repeated notification about the same visit never double-credits: each visit earns bonuses once.",
+          image: {
+            src: "/integrations/altegio/paid-visit_en.webp",
+            alt: "An attended visit is paid in Altegio; Rimbo has added bonuses and a stamp and updated the Wallet card",
+            caption: "The client has arrived, the visit is paid in Altegio, and Rimbo adds the reward on its own",
+            width: 1600,
+            height: 900,
+          },
         },
         {
           heading: "Stamp cards, coupons, and promocodes live on Altegio",
           content:
-            "Stamp cards. Every completed Altegio visit auto-adds a stamp. Once the customer fills 10 of 10, they get a push notification about their reward and a fresh card starts on its own.\n\nCoupons. Build a coupon like '−20% on coloring, Tuesdays 10:00–14:00'. The happy-hours window activates by itself, the coupon can target specific menu items, and it can pay out extra bonuses on top. Customers open the coupon details straight from the push notification.\n\nPromocodes. Issue a code like 'BEAUTY100' in an Instagram campaign. The customer enters it during the QR scan, and Rimbo applies the discount or credits bonuses instantly. Ideal for launching new services or reactivating dormant clients.\n\nAll three mechanics sit on top of your Altegio schedule without changing the manager's daily workflow.",
+            "Stamp cards. Staff issue the card to a customer once in Rimbo, and from then on every paid visit adds stamps by itself. Stamps can count the whole visit or only the services you choose. Once the customer fills 10 of 10, they get a push notification about their reward, and further stamps go to a new card.\n\nCoupons. Build a coupon like '−20% on coloring, Tuesdays 10:00–14:00'. It works only during its hours and only on the chosen services, and a bonus coupon increases what the visit earns. Staff apply the coupon to the appointment before payment.\n\nPromocodes. Issue a code like 'BEAUTY100' in an Instagram campaign. The customer gives it at the desk, staff enter it in Rimbo, and the discount lands in the Altegio appointment. Ideal for launching new services or reactivating dormant clients.\n\nCoupons, promocodes and completed cards are redeemed once the visit is paid. If the appointment is cancelled before payment, the customer keeps them.",
         },
         {
           heading: "Three-tier discount stack: special → personal → level",
           content:
-            "Altegio lets you set one discount per client. Rimbo gives you three layers at once, and the system picks the right one automatically.\n\nA tier discount kicks in when a customer crosses a spend or visit threshold (say, 'Silver' at 5 visits). On top of that you can pin a personal discount for VIPs. And above both sits a special promotion with date windows: '−15% to everyone before September 1st'.\n\nRimbo computes the effective discount (special > personal > level) and pushes it back into the Altegio client profile. So when the manager opens a new appointment in Altegio, the right percentage is already shown next to the client's name, with no spreadsheets and no reminders.",
+            "Altegio lets you set one discount per client. Rimbo gives you three layers at once, and the system picks the right one automatically.\n\nA level discount kicks in when a customer crosses a spend or visit threshold (say, 'Silver' at 5 visits). For VIPs you can set a personal discount. And above both sits a special promotion with date windows: '−15% to everyone before September 1st'.\n\nRimbo computes the effective discount (special > personal > level) and passes it to the Altegio client profile, so a new appointment is created with the right percentage from the start. When the percentage changes, Rimbo also updates the prices in the customer's existing unpaid appointments for the next 60 days. Discounts a manager set by hand are left alone.",
         },
         {
-          heading: "Pick the right visit when a customer has multiple appointments",
+          heading: "Discounts and bonuses right in the appointment, even with several bookings",
           content:
-            "Common scenario: a client comes in for a morning manicure and returns in the evening for brows. In Altegio that's two separate appointments. When the manager scans the customer's QR code in Rimbo, the modal shows every visit for today, both active and already completed, and the manager picks which one to attach the receipt to.\n\nA 'Mark appointment as completed' checkbox flips the Altegio visit to 'attended' at the same time the receipt is saved. The manager can uncheck it to leave the slot open in the Altegio calendar.\n\nThe receipt summary (bonuses, stamps, payment method) is added as a comment to the Altegio appointment, so the customer's history stays complete on both sides.",
+            "Common scenario: a client comes in for a morning manicure and is booked for brows in the evening. In Altegio that's two separate appointments. After scanning the QR code, staff see the client's appointments for today and tomorrow in Rimbo and pick the right one, or several at once. Visits that are already paid are marked and can't be changed.\n\nNext they add a coupon, a promocode or a bonus redemption, see the amount to pay, and press 'Apply to appointment'. Rimbo writes the discounts into the service prices and leaves a summary in the appointment comment. Rimbo does not change the visit status.\n\nThe payment is taken in Altegio. Bonuses the customer spends are deducted from their balance only after the visit is paid.",
+          image: {
+            src: "/integrations/altegio/apply-discounts_en.webp",
+            alt: "Rimbo checkout: picking the client's appointment, level discount, bonus redemption and the amount to pay in Alteg.io",
+            caption: "Staff pick the appointment and apply discounts, then take the payment in Altegio",
+            width: 1600,
+            height: 900,
+          },
         },
         {
           heading: "Digital cards in Apple Wallet & Google Wallet with push updates",
           content:
-            "Instead of a plastic card, customers add a virtual Rimbo card to Apple Wallet or Google Wallet with a single tap. The card carries the bonus balance 🪙, stamp progress, the current effective discount, and a scannable QR code.\n\nAfter every completed Altegio visit, the card updates on its own: the phone shows the new accrual, and Android users even get a wallet-level push. \n\nIt's a single card for all your mechanics: bonuses, stamps, coupons, tiers. More on the format in our article at https://www.rimbo.com.ua/en/digital-loyalty-cards.",
+            "Instead of a plastic card, customers add a virtual Rimbo card to Apple Wallet or Google Wallet with a single tap. The card carries the bonus balance 🪙, stamp progress, the current effective discount, and a scannable QR code.\n\nAfter every paid Altegio visit, the card updates on its own, and the customer sees the new accrual on their phone.\n\nIt's a single card for all your mechanics: bonuses, stamps, coupons, tiers. More on the format in our article at https://www.rimbo.com.ua/en/digital-loyalty-cards.",
+          image: {
+            src: "/integrations/altegio/wallet-card_en.webp",
+            alt: "A salon loyalty card in Wallet with a bonus balance, level, stamps and QR code",
+            caption: "Balance, stamps and level, always on the customer's phone",
+            width: 1600,
+            height: 900,
+          },
         },
         {
           heading: "Loyalty program for barbershops: practical scenarios",
           content:
-            "The classic barbershop deal, '10 cuts, 11th free', becomes a digital stamp card in Rimbo that grows automatically after every Altegio appointment. The barista or admin doesn't tap anything; the system handles it.\n\nLayer bonuses on extra services (beard, styling) and cashback on retail items: wax, shampoo, fragrance. Use special discounts to fill the low-load hours ('−25% on weekdays 11:00–14:00').\n\nA referral program brings clients back via friends: each barber can hand out a personal invite code straight from the Rimbo dashboard.",
+            "The classic barbershop deal, '10 cuts, 11th free', becomes a digital stamp card in Rimbo that grows after every paid Altegio visit. The barber or admin doesn't stamp anything by hand; the system handles it.\n\nLayer bonuses on top for every service in the visit: haircut, beard, styling. Use special discounts to fill the low-load hours ('−25% on weekdays 11:00–14:00').\n\nA referral program brings new clients through friends: a client shares their personal link and gets a reward when the friend pays for a visit.",
         },
         {
           heading: "Beauty salon retention: what changes with Rimbo",
@@ -2705,17 +2768,24 @@ export const dictionaries = {
         {
           heading: "5-step setup",
           content:
-            "1. Open Rimbo → Integrations → Altegio and click 'Connect'.\n\n2. Enter the email or phone and password of your Altegio account. Rimbo exchanges them for an access token (the password is never stored).\n\n3. Enter your Altegio salon ID (company_id) from the Altegio admin.\n\n4. Optional: pick the Altegio loyalty card type Rimbo should mirror balances to. Skip if you don't run a native Altegio card.\n\n5. Copy the webhook URL from Rimbo and paste it into Altegio → Settings → Webhooks. Click 'Test connection' and you're done.\n\nThe whole flow takes 5 minutes. After that, bonuses and stamps accrue automatically with every completed visit.",
+            "You need two kinds of access: company admin in Rimbo, and the right to manage the salon's users in Altegio. This is usually the salon owner.\n\n1. In Rimbo, open Integrations → Alteg.io and click 'Connect'.\n\n2. alteg.io opens. Sign in to your account and choose the locations that should work with Rimbo.\n\n3. Check the salon name and the list of permissions, then approve the access. If alteg.io says the app has not been reviewed, that is expected: Rimbo is installed from a direct link.\n\n4. On the last alteg.io screen, press the yellow button that goes to setup («Перейти до налаштування» in Ukrainian). Do not press the white «Керувати застосунком» (manage the app): without this step the salon is not connected, even though alteg.io already says it is.\n\n5. You come back to Rimbo. Confirm the company and the place for each salon.\n\nThe whole flow takes about 5 minutes. There is no login, password, salon ID or webhook address to enter in Rimbo. After that, bonuses and stamps accrue with every paid visit.",
+          image: {
+            src: "/integrations/altegio/setup-finish.webp",
+            alt: "The last alteg.io connection screen, in Ukrainian: the yellow button that goes to setup is outlined in red",
+            caption: "Step 4: press the yellow button to finish connecting in Rimbo (the alteg.io screen is shown in Ukrainian)",
+            width: 1144,
+            height: 660,
+          },
         },
         {
           heading: "Security, GDPR, and ownership of customer data",
           content:
-            "Altegio credentials are stored only as an access token, and your password never sits in Rimbo in plaintext. Webhooks are signed with an HMAC secret you can rotate at any time.\n\nAfter connecting, the login fields lock against accidental edits. You can update the salon ID independently without re-entering the password. Disconnecting wipes the token and webhook secret completely.\n\nCustomer data is yours. Rimbo processes it as a data processor under your agreement with your customers, in line with GDPR and Ukrainian personal-data law. Customer bases never mix between companies, and you can export your data at any time.",
+            "Rimbo never receives your Altegio login or password: you sign in only on the alteg.io site. You see the list of permissions before you approve it.\n\nAccess is granted per salon. Rimbo works only with the locations where you installed the app, and uses a separate temporary key for each one that lasts an hour. A salon is connected only after a company admin confirms it in Rimbo.\n\nYou can disconnect at any time: with the button in Rimbo, which removes the app from your salons and erases the settings, or by removing the app in Altegio.\n\nCustomer data is yours. Rimbo processes it as a data processor under your agreement with your customers, in line with GDPR and Ukrainian personal-data law. Customer bases never mix between companies, and you can export your data at any time.",
         },
         {
           heading: "Ready to start? Connect Rimbo to Altegio for free",
           content:
-            "Try the integration on a free 14-day trial. Setup takes 5 minutes; the first bonuses accrue right after the first completed Altegio visit.\n\nGet started at https://rimbo.id → Integrations → Altegio. Need a hand with setup? Email support@rimbo.id and we'll walk you through it.",
+            "Try the integration on a free 14-day trial. Connecting takes about 5 minutes; the first bonuses accrue right after the first paid Altegio visit.\n\nNo company in Rimbo yet? [Leave a request](#contact), and we will create it and help you set things up. Already have one? Open https://rimbo.id → Integrations → Alteg.io. Questions? Email support@rimbo.id.",
         },
       ],
     },
@@ -3645,7 +3715,7 @@ export const dictionaries = {
         {
           heading: "Mini-FAQ: a loyalty program in a barbershop",
           content:
-            "**Does the client need to install an app?** No. The card is added to Apple Wallet or Google Wallet via QR in 30 seconds, and from the card the client can open their personal cabinet at any time: visit history, bonuses, certificates. Per [Devlight 2025](https://devlight.io/loyalty-research-2025/), 23.2% of Ukrainians refuse a program that requires installing an app, so a standalone app would kill conversion.\n\n**We run on Altegio. How does this fit?** Rimbo has a direct [Altegio](/en/integrations/altegio) integration. Once a visit is confirmed, the data syncs: Altegio shows the price already with the loyalty discount applied and the credited stamps or bonuses. The admin keeps working in the familiar booking system with no manual duplication.\n\n**What if we book through EasyWeek?** The EasyWeek integration is in the works and coming soon. Until then Rimbo works on top of any booking system: a QR scan at the counter takes two seconds.\n\n**What happens to the stamps when a barber quits?** Nothing. Stamps and 🪙 bonuses belong to the venue, not the barber. The client sees their progress on the phone, receives your push notifications and returns to the barbershop instead of following the barber.",
+            "**Does the client need to install an app?** No. The card is added to Apple Wallet or Google Wallet via QR in 30 seconds, and from the card the client can open their personal cabinet at any time: visit history, bonuses, certificates. Per [Devlight 2025](https://devlight.io/loyalty-research-2025/), 23.2% of Ukrainians refuse a program that requires installing an app, so a standalone app would kill conversion.\n\n**We run on Altegio. How does this fit?** Rimbo has a direct [Altegio](/en/integrations/altegio) integration. The admin scans the client's card, and the discount, coupon or redeemed bonuses go straight into the Altegio appointment. You take the payment in Altegio, as before, and Rimbo adds bonuses and stamps on its own once the visit is paid.\n\n**What if we book through EasyWeek?** The EasyWeek integration is in the works and coming soon. Until then Rimbo works on top of any booking system: a QR scan at the counter takes two seconds.\n\n**What happens to the stamps when a barber quits?** Nothing. Stamps and 🪙 bonuses belong to the venue, not the barber. The client sees their progress on the phone, receives your push notifications and returns to the barbershop instead of following the barber.",
         },
         {
           heading: "Try Rimbo: 14 days free for your barbershop",
@@ -3689,7 +3759,7 @@ export const dictionaries = {
         {
           heading: "Mini-FAQ: loyalty in a beauty salon",
           content:
-            "**What do we do with old plastic cards and discounts?** Convert them into tiers: regulars immediately get Gold or VIP and keep their benefit, but now status is maintained by visits. Nobody loses anything, and you regain control over margin.\n\n**Do bonuses expire?** That is up to you. Per [Devlight 2025](https://devlight.io/loyalty-research-2025/), 56% of customers are irritated by expiring bonuses, so we recommend a soft term (say, 6 months) plus a mandatory push warning a week ahead, which doubles as one more reason to visit.\n\n**We book via Altegio, why add Rimbo?** Altegio covers booking, and Rimbo adds the loyalty layer on top. Once a visit is confirmed the data syncs: Altegio shows the price with the discount applied and the credited stamps or bonuses. The integration is already live, while cards, 🪙 bonuses, tiers and push notifications work on top of any booking system.",
+            "**What do we do with old plastic cards and discounts?** Convert them into tiers: regulars immediately get Gold or VIP and keep their benefit, but now status is maintained by visits. Nobody loses anything, and you regain control over margin.\n\n**Do bonuses expire?** That is up to you. Per [Devlight 2025](https://devlight.io/loyalty-research-2025/), 56% of customers are irritated by expiring bonuses, so we recommend a soft term (say, 6 months) plus a mandatory push warning a week ahead, which doubles as one more reason to visit.\n\n**We book via Altegio, why add Rimbo?** Altegio covers booking, and Rimbo adds the loyalty layer on top. Discounts and bonuses are applied right to the appointment, you take the payment in Altegio, and once the visit is paid Rimbo adds bonuses and stamps on its own. The integration is already live, while cards, 🪙 bonuses, tiers and push notifications work on top of any booking system.",
         },
         {
           heading: "14 days free for your salon",

@@ -27,6 +27,7 @@ export default function AltegioIntegrationPage() {
         description={dict.altegioIntegration.metaDescription}
         url={`${SITE_URL}/integrations/altegio`}
         datePublished="2026-05-12"
+        dateModified="2026-12-30"
         locale="uk"
       />
       <BreadcrumbSchema
