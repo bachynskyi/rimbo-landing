@@ -738,7 +738,7 @@ export const dictionaries = {
         {
           heading: "Чому вбудована лояльність Altegio закриває не всі потреби",
           content:
-            "Altegio працює як потужна платформа для онлайн-запису, CRM та фінансів салонів краси, барбершопів і клінік. Її вбудована програма лояльності справді працює: дисконтні картки, бонусні рахунки, абонементи. Але для зростання бізнесу цього часто замало.\n\nКлієнт не має зручної цифрової картки в Apple Wallet чи Google Wallet, тому забуває про вашу програму. Немає push-сповіщень, коли він поруч або коли картку заповнено. Немає реферальної механіки, купонів з обмеженням за часом, RFM-сегментації клієнтів.\n\nЗалучити нового клієнта в 5 разів дорожче, ніж утримати наявного. Тому власники салонів, перукарень та кав'ярень будують поверх Altegio повноцінну систему утримання, і саме цю задачу закриває інтеграція Rimbo.",
+            "Altegio працює як потужна платформа для онлайн-запису, CRM та фінансів салонів краси, барбершопів і клінік. Її вбудована програма лояльності справді працює: дисконтні картки, бонусні рахунки, абонементи. Але для зростання бізнесу цього часто замало.\n\nКлієнт не має зручної цифрової картки в Apple Wallet чи Google Wallet, тому забуває про вашу програму. Немає push-сповіщень, коли він поруч або коли картку заповнено. Немає реферальної механіки, купонів з обмеженням за часом, RFM-сегментації клієнтів.\n\nЗалучити нового клієнта в 5 разів дорожче, ніж утримати наявного. Тому власники салонів і барбершопів будують поверх Altegio повноцінну систему утримання, і саме цю задачу закриває інтеграція Rimbo.",
         },
         {
           heading: "Як працює інтеграція Rimbo з Altegio",
@@ -763,8 +763,8 @@ export const dictionaries = {
             "Rimbo чекає на дві умови: візит в Altegio позначено як «прийшов» і рахунок повністю оплачено. Щойно обидві виконано, бонуси нараховуються за вашою формулою (наприклад, 5% від суми візиту), і клієнт бачить їх у своїй картці Wallet. Сама лише зміна статусу або передоплата бонусів не дає.\n\nЯкщо суму оплаченого візиту в Altegio пізніше змінили, Rimbo перерахує різницю й скоригує гаманець. Якщо запис скасовано або видалено, нараховані за нього бонуси та штампи знімаються.\n\nПовторне повідомлення про той самий візит нічого не дублює: за один візит бонуси нараховуються один раз.",
           image: {
             src: "/integrations/altegio/paid-visit_uk.webp",
-            alt: "Візит в Altegio оплачено, Rimbo нарахував бонуси, додав штамп і оновив картку у Wallet",
-            caption: "Візит оплачено в Altegio, і Rimbo сам нараховує винагороду",
+            alt: "Візит в Altegio завершено й оплачено, Rimbo нарахував бонуси, додав штамп і оновив картку у Wallet",
+            caption: "Клієнт прийшов, візит оплачено в Altegio, і Rimbo сам нараховує винагороду",
             width: 1600,
             height: 900,
           },
@@ -2705,8 +2705,8 @@ export const dictionaries = {
             "Rimbo waits for two things: the visit is marked as arrived in Altegio, and the bill is fully paid. Once both are true, bonuses accrue using your formula (say, 5% of the visit total) and the customer sees them on their Wallet card. A status change alone, or a prepayment, earns nothing.\n\nIf the total of a paid visit is later changed in Altegio, Rimbo calculates the difference and adjusts the wallet. If the appointment is cancelled or deleted, the bonuses and stamps earned for it are taken back.\n\nA repeated notification about the same visit never double-credits: each visit earns bonuses once.",
           image: {
             src: "/integrations/altegio/paid-visit_en.webp",
-            alt: "A visit is paid in Altegio; Rimbo has added bonuses and a stamp and updated the Wallet card",
-            caption: "The visit is paid in Altegio, and Rimbo adds the reward on its own",
+            alt: "An attended visit is paid in Altegio; Rimbo has added bonuses and a stamp and updated the Wallet card",
+            caption: "The client has arrived, the visit is paid in Altegio, and Rimbo adds the reward on its own",
             width: 1600,
             height: 900,
           },
