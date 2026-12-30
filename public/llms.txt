@@ -23,7 +23,7 @@
 
 ## Integrations
 - Poster POS: live. Bonuses accrue automatically from closed receipts via webhooks; edits and deletions are reconciled automatically.
-- Altegio (alteg.io): live. After a visit is confirmed, data syncs both ways; Altegio shows the price with the loyalty discount applied and the credited stamps or bonuses.
+- Altegio (alteg.io): live. Connected by installing the Rimbo app in Altegio, with no password shared. Staff apply coupons, bonuses and level discounts to the appointment, payment is taken in Altegio, and bonuses and stamps accrue automatically once the visit is marked as arrived and fully paid.
 - RO App (ex-RemOnline): live. Bonuses and stamps accrue automatically when an order closes successfully; staff apply tier discounts, bonus redemption and coupons as line discounts on the RO App order, and edits, cancellations and deletions are reconciled automatically.
 - EasyWeek: in development.
 - Open REST API on the Business plan for custom integrations with a website or CRM.
